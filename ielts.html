@@ -17,8 +17,14 @@
     #videos p { font-size:15px; margin:6px 0; }
     #videos a { color:var(--primary); text-decoration:none; }
     #videos a:hover { text-decoration:underline; }
-    #plan { color:var(--muted); font-size:15px; }
-    @media (max-width:768px){ #books, #bloggers, #paths { grid-template-columns:1fr; } }
+    #plan { font-size:15px; }
+    #plan .hint { color:var(--muted); font-size:13px; margin-bottom:14px; }
+    .plan-row { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:6px; }
+    .plan-row label { font-size:13px; }
+    #planResult h2 { font-size:20px; color:var(--primary); margin:22px 0 12px; }
+    #planResult h3 { font-size:17px; color:var(--primary); margin-bottom:6px; }
+    #planResult .card { background:var(--bg); }
+    @media (max-width:768px){ #books, #bloggers, #paths { grid-template-columns:1fr; } .plan-row { grid-template-columns:repeat(2,1fr); } }
   </style>
 </head>
 <body>
@@ -48,16 +54,35 @@
     </section>
 
     <section>
-      <div class="ielts-section"><h2>个性化周计划</h2></div>
-      <div id="plan" class="card">个性化每周备考计划即将上线，敬请期待。</div>
+      <div class="ielts-section"><h2>个性化周计划</h2><p class="sub">填写四个单项当前小分与目标分，生成每周备考计划</p></div>
+      <div id="plan" class="card">
+        <div class="plan-row">
+          <div><label for="p-l">听力 当前分</label><input id="p-l" type="number" min="0" max="9" step="0.5" placeholder="如 6"></div>
+          <div><label for="p-r">阅读 当前分</label><input id="p-r" type="number" min="0" max="9" step="0.5" placeholder="如 6.5"></div>
+          <div><label for="p-w">写作 当前分</label><input id="p-w" type="number" min="0" max="9" step="0.5" placeholder="如 5"></div>
+          <div><label for="p-s">口语 当前分</label><input id="p-s" type="number" min="0" max="9" step="0.5" placeholder="如 6"></div>
+        </div>
+        <div class="plan-row">
+          <div><label for="t-l">听力 目标分</label><input id="t-l" type="number" min="0" max="9" step="0.5" placeholder="如 6.5"></div>
+          <div><label for="t-r">阅读 目标分</label><input id="t-r" type="number" min="0" max="9" step="0.5" placeholder="如 7"></div>
+          <div><label for="t-w">写作 目标分</label><input id="t-w" type="number" min="0" max="9" step="0.5" placeholder="如 6.5"></div>
+          <div><label for="t-s">口语 目标分</label><input id="t-s" type="number" min="0" max="9" step="0.5" placeholder="如 6.5"></div>
+        </div>
+        <p class="hint">分数范围 0-9，步长 0.5。计划周数：最大差距 ≤0.5 → 4 周；≤1 → 6 周；否则 8 周。</p>
+        <button type="button" class="btn" onclick="generatePlan()">生成备考计划</button>
+        <div id="planResult"></div>
+      </div>
     </section>
   </main>
   <footer id="footer"></footer>
   <script src="js/common.js"></script>
   <script src="js/data-loader.js"></script>
+  <script src="js/ielts-plan.js"></script>
   <script src="js/ielts.js"></script>
   <script>
     Nav.render("ielts"); Nav.footer();
+    const savedPlan = store.get("ielts:plan");
+    if (savedPlan) document.getElementById("planResult").innerHTML = savedPlan;
     renderResources().catch(e => {
       document.getElementById("books").innerHTML = `<p class="muted">资源加载失败：${e.message}</p>`;
     });

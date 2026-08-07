@@ -20,3 +20,17 @@ async function renderResources() {
   document.getElementById("videos").innerHTML = videoHtml;
   document.getElementById("paths").innerHTML = pathHtml;
 }
+
+async function generatePlan() {
+  const g = (id) => parseFloat(document.getElementById(id).value);
+  const scores = { listening: g("p-l"), reading: g("p-r"), writing: g("p-w"), speaking: g("p-s") };
+  const target = { listening: g("t-l"), reading: g("t-r"), writing: g("t-w"), speaking: g("t-s") };
+  if (Object.values(scores).some(isNaN) || Object.values(target).some(isNaN)) { alert("请填写四个小分与目标分"); return; }
+  const d = await Loader.loadJSON("data/ielts-resources.json");
+  const plan = IeltsPlan.buildWeeklyPlan(scores, target, d);
+  const skillNames = { listening:"听力", reading:"阅读", writing:"写作", speaking:"口语" };
+  document.getElementById("planResult").innerHTML = `<h2>你的 ${plan.length} 周备考计划</h2>` +
+    plan.map(p => `<div class="card"><h3>第 ${p.week} 周 · 重点：${skillNames[p.focus]}</h3><ul>${p.tasks.map(t=>`<li>${t}</li>`).join("")}</ul></div>`).join("") +
+    `<button class="btn secondary" onclick="window.print()">打印计划</button>`;
+  store.set("ielts:plan", document.getElementById("planResult").innerHTML);
+}
