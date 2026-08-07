@@ -5,15 +5,92 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>留学自测 · 自测推荐</title>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .quiz-tip { color:var(--muted); font-size:14px; margin:6px 0 18px; }
+    .form-group { background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+                  padding:18px 20px; margin-bottom:16px; }
+    .form-group h2 { font-size:16px; color:var(--primary); margin-bottom:8px; }
+    .opt-group label { display:inline-flex; align-items:center; gap:6px; margin:4px 20px 4px 0;
+                       font-size:15px; color:var(--text); cursor:pointer; }
+    .opt-group input { width:auto; accent-color:var(--primary); margin:0; }
+    .inline-row { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+    .inline-row input[type="number"] { max-width:200px; }
+    .hint { color:var(--muted); font-size:13px; margin-top:6px; }
+    #result h2 { font-size:18px; margin:18px 0 8px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:16px; margin:8px 0 20px; }
+    .cards .card { margin-bottom:0; }
+    .card h3 small { font-weight:400; color:var(--muted); }
+    .card p { font-size:14px; margin:4px 0; }
+    .card .btn { margin-top:8px; }
+  </style>
 </head>
 <body>
   <header id="nav"></header>
   <main class="container">
     <h1>自测推荐</h1>
-    <p>待实现</p>
+    <p class="quiz-tip">填写问卷，为你推荐冲刺 / 匹配 / 保底三档院校。上次填写的内容会自动恢复。</p>
+
+    <div id="quiz">
+      <form onsubmit="return startQuiz()">
+        <div class="form-group">
+          <h2>① 本科专业</h2>
+          <label for="major">请选择你的本科专业</label>
+          <select id="major"><option value="">请选择本科专业</option></select>
+        </div>
+
+        <div class="form-group">
+          <h2>② 目标国家（可多选；不勾选视为不限）</h2>
+          <div class="opt-group">
+            <label><input type="checkbox" name="country" value="all"> 不限</label>
+            <label><input type="checkbox" name="country" value="uk"> 英国</label>
+            <label><input type="checkbox" name="country" value="us"> 美国</label>
+            <label><input type="checkbox" name="country" value="au"> 澳大利亚</label>
+            <label><input type="checkbox" name="country" value="ca"> 加拿大</label>
+            <label><input type="checkbox" name="country" value="hk"> 香港</label>
+            <label><input type="checkbox" name="country" value="sg"> 新加坡</label>
+            <label><input type="checkbox" name="country" value="eu"> 欧洲</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <h2>③ 成绩 GPA</h2>
+          <label for="gpa">你的 GPA 成绩</label>
+          <div class="inline-row">
+            <input id="gpa" type="number" min="0" step="0.01" placeholder="如 3.6">
+            <div class="opt-group">
+              <label><input type="radio" name="gpaScale" value="4" checked> 4.0 制</label>
+              <label><input type="radio" name="gpaScale" value="100"> 百分制</label>
+            </div>
+          </div>
+          <p class="hint">4.0 制范围为 0–4；百分制范围为 0–100。系统会自动换算为 4.0 制。</p>
+        </div>
+
+        <div class="form-group">
+          <h2>④ 留学目的与预算</h2>
+          <label>留学目的（单选）</label>
+          <div class="opt-group">
+            <label><input type="radio" name="purpose" value="employment"> 就业</label>
+            <label><input type="radio" name="purpose" value="phd"> 深造</label>
+            <label><input type="radio" name="purpose" value="immigration"> 移民</label>
+            <label><input type="radio" name="purpose" value="experience"> 体验</label>
+          </div>
+          <label for="budget">年度预算（人民币万元/年）</label>
+          <div class="inline-row">
+            <input id="budget" type="number" min="0" step="1" placeholder="如 40">
+          </div>
+        </div>
+
+        <button type="submit" class="btn" style="font-size:16px;padding:12px 36px">开始推荐</button>
+      </form>
+    </div>
+
+    <div id="result"></div>
   </main>
   <footer id="footer"></footer>
   <script src="js/common.js"></script>
-  <script>Nav.render("quiz"); Nav.footer();</script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/recommend.js"></script>
+  <script src="js/quiz.js"></script>
+  <script>Nav.render("quiz"); Nav.footer(); init();</script>
 </body>
 </html>
