@@ -11,12 +11,33 @@
     "totalCostAnnual": 43,
     "gpaGate": 3.7,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["计算机科学", "法学", "哲学"],
-    "purposeFit": { "employment": 4, "phd": 5, "immigration": 1, "experience": 3 },
+    "hotMajors": [
+      "计算机科学",
+      "法学",
+      "哲学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
     "applyUrl": "https://www.ox.ac.uk/admissions/graduate",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/oxford.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/oxford.png"
   },
   {
     "id": "cambridge",
@@ -30,12 +51,34 @@
     "totalCostAnnual": 46,
     "gpaGate": 3.7,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["计算机科学", "数学", "法学"],
-    "purposeFit": { "employment": 4, "phd": 5, "immigration": 1, "experience": 3 },
+    "hotMajors": [
+      "计算机科学",
+      "数学",
+      "法学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
     "applyUrl": "https://www.graduate.study.cam.ac.uk/",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩", "学术写作样本"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/cambridge.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "学术写作样本"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/cambridge.png"
   },
   {
     "id": "imperial",
@@ -49,12 +92,34 @@
     "totalCostAnnual": 53,
     "gpaGate": 3.5,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["电子电气工程", "机械工程", "计算机科学", "化学"],
-    "purposeFit": { "employment": 5, "phd": 5, "immigration": 1, "experience": 3 },
+    "hotMajors": [
+      "电子电气工程",
+      "机械工程",
+      "计算机科学",
+      "化学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
     "applyUrl": "https://www.imperial.ac.uk/study/",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/imperial.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/imperial.png"
   },
   {
     "id": "lse",
@@ -68,12 +133,34 @@
     "totalCostAnnual": 41,
     "gpaGate": 3.5,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["经济学", "金融学", "商科", "法学"],
-    "purposeFit": { "employment": 5, "phd": 5, "immigration": 1, "experience": 4 },
+    "hotMajors": [
+      "经济学",
+      "金融学",
+      "商科",
+      "法学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 4
+    },
     "applyUrl": "https://www.lse.ac.uk/study",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/lse.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/lse.png"
   },
   {
     "id": "ucl",
@@ -87,11 +174,34 @@
     "totalCostAnnual": 43,
     "gpaGate": 3.3,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["计算机科学", "经济学", "建筑学", "临床医学"],
-    "purposeFit": { "employment": 4, "phd": 5, "immigration": 1, "experience": 4 },
+    "hotMajors": [
+      "计算机科学",
+      "经济学",
+      "建筑学",
+      "临床医学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 4
+    },
     "applyUrl": "https://www.ucl.ac.uk/prospective-students/graduate",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩", "作品集（建筑类）"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "作品集（建筑类）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/ucl.jpg"
   },
   {
@@ -106,12 +216,34 @@
     "totalCostAnnual": 38,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (写作不低于 6.0)",
-    "hotMajors": ["计算机科学", "电子电气工程", "商科", "材料科学"],
-    "purposeFit": { "employment": 4, "phd": 4, "immigration": 4, "experience": 4 },
+    "hotMajors": [
+      "计算机科学",
+      "电子电气工程",
+      "商科",
+      "材料科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 4,
+      "experience": 4
+    },
     "applyUrl": "https://www.manchester.ac.uk/study/international/postgraduate-taught/admissions/",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/manchester.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/manchester.png"
   },
   {
     "id": "kcl",
@@ -125,12 +257,34 @@
     "totalCostAnnual": 40,
     "gpaGate": 3.2,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["临床医学", "法学", "心理学"],
-    "purposeFit": { "employment": 4, "phd": 4, "immigration": 1, "experience": 4 },
+    "hotMajors": [
+      "临床医学",
+      "法学",
+      "心理学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 1,
+      "experience": 4
+    },
     "applyUrl": "https://www.kcl.ac.uk/study",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩", "实习证明"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/kcl.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "实习证明"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/kcl.png"
   },
   {
     "id": "edinburgh",
@@ -144,11 +298,32 @@
     "totalCostAnnual": 40,
     "gpaGate": 3.2,
     "ieltsRequirement": "7.0 (单项不低于 6.0)",
-    "hotMajors": ["人工智能", "生命科学", "商科"],
-    "purposeFit": { "employment": 4, "phd": 4, "immigration": 3, "experience": 4 },
+    "hotMajors": [
+      "人工智能",
+      "生命科学",
+      "商科"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
     "applyUrl": "https://www.ed.ac.uk/studying",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/edinburgh.jpg"
   },
   {
@@ -163,12 +338,34 @@
     "totalCostAnnual": 38,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["商科", "金融学", "数学"],
-    "purposeFit": { "employment": 5, "phd": 4, "immigration": 2, "experience": 3 },
+    "hotMajors": [
+      "商科",
+      "金融学",
+      "数学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 2,
+      "experience": 3
+    },
     "applyUrl": "https://warwick.ac.uk/study",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩", "GMAT/GRE 成绩（部分项目）"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/warwick.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "GMAT/GRE 成绩（部分项目）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/warwick.png"
   },
   {
     "id": "bristol",
@@ -182,12 +379,33 @@
     "totalCostAnnual": 36,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["电子电气工程", "机械工程", "计算机科学"],
-    "purposeFit": { "employment": 4, "phd": 4, "immigration": 2, "experience": 3 },
+    "hotMajors": [
+      "电子电气工程",
+      "机械工程",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 2,
+      "experience": 3
+    },
     "applyUrl": "https://www.bristol.ac.uk/study/",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/bristol.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/bristol.png"
   },
   {
     "id": "leeds",
@@ -201,12 +419,34 @@
     "totalCostAnnual": 33,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["商科", "数字媒体", "教育学"],
-    "purposeFit": { "employment": 4, "phd": 3, "immigration": 3, "experience": 4 },
+    "hotMajors": [
+      "商科",
+      "数字媒体",
+      "教育学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 3,
+      "immigration": 3,
+      "experience": 4
+    },
     "applyUrl": "https://www.leeds.ac.uk/study",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩", "作品集（传媒类）"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/leeds.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "作品集（传媒类）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/leeds.png"
   },
   {
     "id": "mit",
@@ -220,12 +460,35 @@
     "totalCostAnnual": 58,
     "gpaGate": 3.8,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["计算机科学", "电子电气工程", "机械工程", "数学"],
-    "purposeFit": { "employment": 5, "phd": 5, "immigration": 1, "experience": 2 },
+    "hotMajors": [
+      "计算机科学",
+      "电子电气工程",
+      "机械工程",
+      "数学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 2
+    },
     "applyUrl": "https://mitadmissions.org/",
-    "materials": ["成绩单", "推荐信 3 封", "个人陈述", "CV", "语言成绩", "研究计划"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/mit.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "研究计划"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/mit.png"
   },
   {
     "id": "stanford",
@@ -239,12 +502,35 @@
     "totalCostAnnual": 60,
     "gpaGate": 3.8,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["计算机科学", "人工智能", "商科", "生命科学"],
-    "purposeFit": { "employment": 5, "phd": 5, "immigration": 1, "experience": 3 },
+    "hotMajors": [
+      "计算机科学",
+      "人工智能",
+      "商科",
+      "生命科学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
     "applyUrl": "https://admission.stanford.edu/",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩", "研究计划"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/stanford.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "研究计划"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/stanford.png"
   },
   {
     "id": "harvard",
@@ -258,12 +544,35 @@
     "totalCostAnnual": 56,
     "gpaGate": 3.8,
     "ieltsRequirement": "7.5 (单项不低于 7.0)",
-    "hotMajors": ["法学", "商科", "生命科学", "经济学"],
-    "purposeFit": { "employment": 5, "phd": 5, "immigration": 1, "experience": 3 },
+    "hotMajors": [
+      "法学",
+      "商科",
+      "生命科学",
+      "经济学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
     "applyUrl": "https://college.harvard.edu/admissions",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩", "GMAT/GRE 成绩（部分项目）"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/harvard.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "GMAT/GRE 成绩（部分项目）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/harvard.png"
   },
   {
     "id": "caltech",
@@ -277,11 +586,34 @@
     "totalCostAnnual": 58,
     "gpaGate": 3.8,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["物理学", "天体物理", "化学", "数学"],
-    "purposeFit": { "employment": 3, "phd": 5, "immigration": 1, "experience": 2 },
+    "hotMajors": [
+      "物理学",
+      "天体物理",
+      "化学",
+      "数学"
+    ],
+    "purposeFit": {
+      "employment": 3,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 2
+    },
     "applyUrl": "https://www.admissions.caltech.edu/",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩", "研究计划"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "研究计划"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/caltech.jpg"
   },
   {
@@ -296,12 +628,35 @@
     "totalCostAnnual": 54,
     "gpaGate": 3.8,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["数学", "物理学", "计算机科学", "哲学"],
-    "purposeFit": { "employment": 4, "phd": 5, "immigration": 1, "experience": 2 },
+    "hotMajors": [
+      "数学",
+      "物理学",
+      "计算机科学",
+      "哲学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 2
+    },
     "applyUrl": "https://admission.princeton.edu/",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩", "学术写作样本"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/princeton.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "学术写作样本"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/princeton.png"
   },
   {
     "id": "yale",
@@ -315,12 +670,34 @@
     "totalCostAnnual": 61,
     "gpaGate": 3.7,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["法学", "经济学", "心理学", "生命科学"],
-    "purposeFit": { "employment": 4, "phd": 5, "immigration": 1, "experience": 3 },
+    "hotMajors": [
+      "法学",
+      "经济学",
+      "心理学",
+      "生命科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
     "applyUrl": "https://www.yale.edu/admissions",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/yale.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/yale.png"
   },
   {
     "id": "columbia",
@@ -334,12 +711,35 @@
     "totalCostAnnual": 63,
     "gpaGate": 3.7,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["金融学", "经济学", "新闻学", "法学"],
-    "purposeFit": { "employment": 5, "phd": 4, "immigration": 1, "experience": 5 },
+    "hotMajors": [
+      "金融学",
+      "经济学",
+      "新闻学",
+      "法学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 1,
+      "experience": 5
+    },
     "applyUrl": "https://www.columbia.edu/content/admissions",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩", "写作样本"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/columbia.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "写作样本"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/columbia.png"
   },
   {
     "id": "ucla",
@@ -353,12 +753,33 @@
     "totalCostAnnual": 44,
     "gpaGate": 3.3,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["生命科学", "心理学", "计算机科学"],
-    "purposeFit": { "employment": 4, "phd": 4, "immigration": 2, "experience": 4 },
+    "hotMajors": [
+      "生命科学",
+      "心理学",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 2,
+      "experience": 4
+    },
     "applyUrl": "https://admission.ucla.edu/",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/ucla.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/ucla.png"
   },
   {
     "id": "nyu",
@@ -372,12 +793,35 @@
     "totalCostAnnual": 58,
     "gpaGate": 3.3,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["金融学", "商科", "数字媒体", "心理学"],
-    "purposeFit": { "employment": 5, "phd": 3, "immigration": 1, "experience": 5 },
+    "hotMajors": [
+      "金融学",
+      "商科",
+      "数字媒体",
+      "心理学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 3,
+      "immigration": 1,
+      "experience": 5
+    },
     "applyUrl": "https://www.nyu.edu/admissions.html",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩", "作品集（艺术类）"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/nyu.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "作品集（艺术类）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/nyu.png"
   },
   {
     "id": "melbourne",
@@ -391,11 +835,33 @@
     "totalCostAnnual": 35,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["商科", "生命科学", "临床医学", "计算机科学"],
-    "purposeFit": { "employment": 5, "phd": 4, "immigration": 5, "experience": 4 },
+    "hotMajors": [
+      "商科",
+      "生命科学",
+      "临床医学",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 5,
+      "experience": 4
+    },
     "applyUrl": "https://study.unimelb.edu.au/",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/melbourne.jpg"
   },
   {
@@ -410,11 +876,33 @@
     "totalCostAnnual": 36,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["商科", "法学", "计算机科学", "生命科学"],
-    "purposeFit": { "employment": 4, "phd": 4, "immigration": 5, "experience": 4 },
+    "hotMajors": [
+      "商科",
+      "法学",
+      "计算机科学",
+      "生命科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 5,
+      "experience": 4
+    },
     "applyUrl": "https://www.sydney.edu.au/study.html",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/sydney.jpg"
   },
   {
@@ -429,11 +917,33 @@
     "totalCostAnnual": 34,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["电子电气工程", "土木工程", "商科", "计算机科学"],
-    "purposeFit": { "employment": 5, "phd": 4, "immigration": 5, "experience": 3 },
+    "hotMajors": [
+      "电子电气工程",
+      "土木工程",
+      "商科",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 5,
+      "experience": 3
+    },
     "applyUrl": "https://www.unsw.edu.au/study",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/unsw.jpg"
   },
   {
@@ -448,11 +958,33 @@
     "totalCostAnnual": 32,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["数学", "物理学", "经济学", "法学"],
-    "purposeFit": { "employment": 4, "phd": 5, "immigration": 5, "experience": 3 },
+    "hotMajors": [
+      "数学",
+      "物理学",
+      "经济学",
+      "法学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 5,
+      "experience": 3
+    },
     "applyUrl": "https://www.anu.edu.au/study",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/anu.jpg"
   },
   {
@@ -467,12 +999,35 @@
     "totalCostAnnual": 32,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["临床医学", "生命科学", "商科", "会计学"],
-    "purposeFit": { "employment": 4, "phd": 4, "immigration": 5, "experience": 3 },
+    "hotMajors": [
+      "临床医学",
+      "生命科学",
+      "商科",
+      "会计学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 5,
+      "experience": 3
+    },
     "applyUrl": "https://www.monash.edu/study",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩", "实习证明"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/monash.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "实习证明"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/monash.png"
   },
   {
     "id": "queensland",
@@ -486,11 +1041,33 @@
     "totalCostAnnual": 31,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["生命科学", "环境科学", "临床医学", "商科"],
-    "purposeFit": { "employment": 4, "phd": 4, "immigration": 5, "experience": 3 },
+    "hotMajors": [
+      "生命科学",
+      "环境科学",
+      "临床医学",
+      "商科"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 5,
+      "experience": 3
+    },
     "applyUrl": "https://study.uq.edu.au/",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/queensland.jpg"
   },
   {
@@ -505,11 +1082,33 @@
     "totalCostAnnual": 41,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["计算机科学", "生命科学", "商科", "心理学"],
-    "purposeFit": { "employment": 5, "phd": 5, "immigration": 4, "experience": 4 },
+    "hotMajors": [
+      "计算机科学",
+      "生命科学",
+      "商科",
+      "心理学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 4,
+      "experience": 4
+    },
     "applyUrl": "https://www.utoronto.ca/admissions",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/toronto.jpg"
   },
   {
@@ -524,12 +1123,34 @@
     "totalCostAnnual": 35,
     "gpaGate": 3.3,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["环境科学", "生命科学", "计算机科学", "商科"],
-    "purposeFit": { "employment": 4, "phd": 5, "immigration": 5, "experience": 4 },
+    "hotMajors": [
+      "环境科学",
+      "生命科学",
+      "计算机科学",
+      "商科"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 5,
+      "experience": 4
+    },
     "applyUrl": "https://you.ubc.ca/",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/ubc.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/ubc.png"
   },
   {
     "id": "mcgill",
@@ -543,11 +1164,34 @@
     "totalCostAnnual": 33,
     "gpaGate": 3.3,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["临床医学", "生命科学", "法学", "心理学"],
-    "purposeFit": { "employment": 4, "phd": 5, "immigration": 5, "experience": 3 },
+    "hotMajors": [
+      "临床医学",
+      "生命科学",
+      "法学",
+      "心理学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 5,
+      "experience": 3
+    },
     "applyUrl": "https://www.mcgill.ca/admissions/",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩", "实习证明"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "实习证明"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/mcgill.jpg"
   },
   {
@@ -562,11 +1206,33 @@
     "totalCostAnnual": 37,
     "gpaGate": 3.3,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["计算机科学", "软件工程", "数学", "电子电气工程"],
-    "purposeFit": { "employment": 5, "phd": 4, "immigration": 5, "experience": 4 },
+    "hotMajors": [
+      "计算机科学",
+      "软件工程",
+      "数学",
+      "电子电气工程"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 5,
+      "experience": 4
+    },
     "applyUrl": "https://uwaterloo.ca/future-students/",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/waterloo.jpg"
   },
   {
@@ -581,11 +1247,32 @@
     "totalCostAnnual": 25,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["法学", "经济与金融", "计算机科学"],
-    "purposeFit": { "employment": 4, "phd": 4, "immigration": 3, "experience": 5 },
+    "hotMajors": [
+      "法学",
+      "经济与金融",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 5
+    },
     "applyUrl": "https://www.admissions.hku.hk/",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/hku.jpg"
   },
   {
@@ -600,12 +1287,34 @@
     "totalCostAnnual": 26,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["临床医学", "商科", "计算机科学", "翻译与口译"],
-    "purposeFit": { "employment": 4, "phd": 4, "immigration": 3, "experience": 5 },
+    "hotMajors": [
+      "临床医学",
+      "商科",
+      "计算机科学",
+      "翻译与口译"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 5
+    },
     "applyUrl": "https://www.cuhk.edu.hk/admissions/",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/cuhk.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/cuhk.png"
   },
   {
     "id": "hkust",
@@ -619,11 +1328,33 @@
     "totalCostAnnual": 26,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["计算机科学", "电子电气工程", "商科", "金融学"],
-    "purposeFit": { "employment": 5, "phd": 4, "immigration": 3, "experience": 5 },
+    "hotMajors": [
+      "计算机科学",
+      "电子电气工程",
+      "商科",
+      "金融学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 5
+    },
     "applyUrl": "https://www.hkust.edu.hk/admissions",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/hkust.jpg"
   },
   {
@@ -638,12 +1369,34 @@
     "totalCostAnnual": 25,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["数据科学", "商科", "电子电气工程", "法学"],
-    "purposeFit": { "employment": 4, "phd": 3, "immigration": 3, "experience": 5 },
+    "hotMajors": [
+      "数据科学",
+      "商科",
+      "电子电气工程",
+      "法学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 3,
+      "immigration": 3,
+      "experience": 5
+    },
     "applyUrl": "https://www.cityu.edu.hk/admissions/",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/cityu.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/cityu.png"
   },
   {
     "id": "nus",
@@ -657,11 +1410,33 @@
     "totalCostAnnual": 34,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["计算机科学", "电子工程", "商科", "生命科学"],
-    "purposeFit": { "employment": 5, "phd": 5, "immigration": 2, "experience": 4 },
+    "hotMajors": [
+      "计算机科学",
+      "电子工程",
+      "商科",
+      "生命科学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 2,
+      "experience": 4
+    },
     "applyUrl": "https://www.nus.edu.sg/admissions",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/nus.jpg"
   },
   {
@@ -676,11 +1451,33 @@
     "totalCostAnnual": 30,
     "gpaGate": 3.0,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["电子电气工程", "材料科学", "机械工程", "计算机科学"],
-    "purposeFit": { "employment": 5, "phd": 4, "immigration": 2, "experience": 4 },
+    "hotMajors": [
+      "电子电气工程",
+      "材料科学",
+      "机械工程",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 2,
+      "experience": 4
+    },
     "applyUrl": "https://www.ntu.edu.sg/admissions",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/ntu.jpg"
   },
   {
@@ -695,12 +1492,35 @@
     "totalCostAnnual": 28,
     "gpaGate": 3.3,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["土木工程", "机械工程", "电子电气工程", "建筑学"],
-    "purposeFit": { "employment": 5, "phd": 4, "immigration": 3, "experience": 4 },
+    "hotMajors": [
+      "土木工程",
+      "机械工程",
+      "电子电气工程",
+      "建筑学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
     "applyUrl": "https://www.tudelft.nl/en/education/admission-and-application",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩", "作品集（建筑类）"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/tudelft.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "作品集（建筑类）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/tudelft.png"
   },
   {
     "id": "tum",
@@ -714,12 +1534,35 @@
     "totalCostAnnual": 17,
     "gpaGate": 3.3,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["机械工程", "电子电气工程", "计算机科学", "建筑学"],
-    "purposeFit": { "employment": 5, "phd": 4, "immigration": 4, "experience": 3 },
+    "hotMajors": [
+      "机械工程",
+      "电子电气工程",
+      "计算机科学",
+      "建筑学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 4,
+      "experience": 3
+    },
     "applyUrl": "https://www.tum.de/en/studies",
-    "materials": ["成绩单", "推荐信 2 封", "个人陈述", "CV", "语言成绩", "课程描述"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/tum.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "课程描述"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/tum.png"
   },
   {
     "id": "ecolepoly",
@@ -733,12 +1576,35 @@
     "totalCostAnnual": 23,
     "gpaGate": 3.3,
     "ieltsRequirement": "6.5 (单项不低于 6.0)",
-    "hotMajors": ["数学", "物理学", "计算机科学", "电子电气工程"],
-    "purposeFit": { "employment": 5, "phd": 5, "immigration": 2, "experience": 3 },
+    "hotMajors": [
+      "数学",
+      "物理学",
+      "计算机科学",
+      "电子电气工程"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 2,
+      "experience": 3
+    },
     "applyUrl": "https://www.polytechnique.edu/en/admissions",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩", "笔试与面试"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
-    "image": "images/schools/ecolepoly.jpg"
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "笔试与面试"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/ecolepoly.png"
   },
   {
     "id": "ethz",
@@ -752,11 +1618,34 @@
     "totalCostAnnual": 17,
     "gpaGate": 3.5,
     "ieltsRequirement": "7.0 (单项不低于 6.5)",
-    "hotMajors": ["计算机科学", "数学", "物理学", "机械工程"],
-    "purposeFit": { "employment": 5, "phd": 5, "immigration": 2, "experience": 3 },
+    "hotMajors": [
+      "计算机科学",
+      "数学",
+      "物理学",
+      "机械工程"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 2,
+      "experience": 3
+    },
     "applyUrl": "https://ethz.ch/en/studies.html",
-    "materials": ["成绩单", "推荐信 2-3 封", "个人陈述", "CV", "语言成绩", "成绩单评估（学历认证）"],
-    "steps": ["查询目标专业页面", "注册申请系统", "填写申请表并上传材料", "缴纳申请费", "等待录取结果"],
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "成绩单评估（学历认证）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
     "image": "images/schools/ethz.jpg"
   }
 ]

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f0f4ff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#3b5bdb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <!-- 简洁装饰：书本与铅笔 -->
+  <g transform="translate(930,100)" opacity="0.9">
+    <rect x="0" y="30" width="150" height="100" rx="8" fill="#fff" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="20" y1="55" x2="130" y2="55" stroke="#1e3a8a" stroke-width="4" opacity="0.8"/>
+    <line x1="20" y1="75" x2="130" y2="75" stroke="#c7d2fe" stroke-width="4"/>
+    <line x1="20" y1="95" x2="90" y2="95" stroke="#c7d2fe" stroke-width="4"/>
+    <rect x="60" y="-6" width="26" height="52" rx="4" fill="#1e3a8a"/>
+    <polygon points="66,46 80,62 94,46" fill="#3b5bdb"/>
+  </g>
+  <!-- 听力波浪 -->
+  <path d="M120 250 Q 200 210 280 250 T 440 250" fill="none" stroke="#1e3a8a" stroke-width="3" opacity="0.35"/>
+  <path d="M520 250 Q 600 210 680 250 T 840 250" fill="none" stroke="#1e3a8a" stroke-width="3" opacity="0.25"/>
+  <!-- 标题 -->
+  <text x="90" y="150" font-size="52" font-weight="bold" fill="#1e3a8a" font-family="'PingFang SC','Microsoft YaHei',sans-serif">雅思备考</text>
+  <text x="92" y="196" font-size="22" fill="#4b5563" font-family="'PingFang SC','Microsoft YaHei',sans-serif">资源推荐 + 输入小分，生成专属备考计划</text>
+  <rect x="92" y="220" width="64" height="4" rx="2" fill="url(#accent)"/>
+</svg>
