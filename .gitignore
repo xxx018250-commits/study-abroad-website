@@ -1,3 +1,5 @@
 # Reasonix 内部状态（非项目文件）
 .reasonix/
 reasonix.toml
+# SDD 执行 scratch（git 历史为最终记录）
+.superpowers/
