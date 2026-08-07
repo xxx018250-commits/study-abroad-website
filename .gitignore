@@ -1,0 +1,3 @@
+# Reasonix 内部状态（非项目文件）
+.reasonix/
+reasonix.toml
