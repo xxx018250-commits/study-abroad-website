@@ -769,6 +769,8 @@ git commit -m "feat: CV 生成器 - 可编辑预览与 PDF 导出"
 
 表单字段：目标专业方向（下拉，取 ps-templates.json 的 templates 键）、本科专业、GPA（数值，可填"3.5/4.0"或"85/100"）、校内表现（多行文本：奖项/科研/社团/活动，每行一条）、目标院校（可选，用于 `{school}`）、职业规划（可选，用于 `{career}`）。
 
+`ps.html` 引入顺序（`<body>` 末尾）：`js/common.js` → `js/data-loader.js` → `vendor/html2pdf.bundle.min.js` → `js/ps.js`；预览区 `<div id="psArea" contenteditable="true"></div>`，按钮：`生成文书`、`导出 PDF`。
+
 - [ ] **Step 2: 编写 `js/ps.js` 渲染逻辑**
 
 ```js
@@ -807,7 +809,12 @@ function renderPS() {
   document.getElementById("psArea").innerHTML = html;
   store.set("ps:draft", { html, key, input });
 }
-function exportPdf() { /* 与 Task 8 相同：html2pdf 或 print 降级 */ }
+function exportPdf() {
+  const el = document.getElementById("psArea");
+  if (typeof html2pdf === "undefined") { window.print(); return; }
+  html2pdf().set({ margin: 10, filename: "my-personal-statement.pdf", html2canvas: { scale: 2 }, jsPDF: { unit: "mm", format: "a4" } }).from(el).save()
+    .catch(() => window.print());
+}
 window.addEventListener("load", () => { const d = store.get("ps:draft", null); if (d) document.getElementById("psArea").innerHTML = d.html; });
 ```
 
