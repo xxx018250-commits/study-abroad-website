@@ -1647,5 +1647,2485 @@
       "等待录取结果"
     ],
     "image": "images/schools/ethz.jpg"
+  },
+  {
+    "id": "glasgow",
+    "name": "University of Glasgow",
+    "nameZh": "格拉斯哥大学",
+    "country": "uk",
+    "worldRank": 79,
+    "city": "Glasgow",
+    "tuitionPerYear": 26,
+    "livingPerYear": 11,
+    "totalCostAnnual": 37,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "计算机科学",
+      "商科",
+      "法学",
+      "生物医学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.gla.ac.uk/postgraduate/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/glasgow.jpg"
+  },
+  {
+    "id": "southampton",
+    "name": "University of Southampton",
+    "nameZh": "南安普顿大学",
+    "country": "uk",
+    "worldRank": 87,
+    "city": "Southampton",
+    "tuitionPerYear": 25,
+    "livingPerYear": 10,
+    "totalCostAnnual": 35,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "电子电气工程",
+      "计算机科学",
+      "机械工程",
+      "环境科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.southampton.ac.uk/courses/postgraduate",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/southampton.jpg"
+  },
+  {
+    "id": "nottingham",
+    "name": "University of Nottingham",
+    "nameZh": "诺丁汉大学",
+    "country": "uk",
+    "worldRank": 97,
+    "city": "Nottingham",
+    "tuitionPerYear": 25,
+    "livingPerYear": 10,
+    "totalCostAnnual": 35,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "商科",
+      "法学",
+      "食品科学",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 3,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.nottingham.ac.uk/studywithus/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/nottingham.jpg"
+  },
+  {
+    "id": "sheffield",
+    "name": "University of Sheffield",
+    "nameZh": "谢菲尔德大学",
+    "country": "uk",
+    "worldRank": 92,
+    "city": "Sheffield",
+    "tuitionPerYear": 24,
+    "livingPerYear": 9,
+    "totalCostAnnual": 33,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "材料科学",
+      "机械工程",
+      "建筑学",
+      "新闻学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.sheffield.ac.uk/postgraduate",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "作品集（设计类）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/sheffield.jpg"
+  },
+  {
+    "id": "durham",
+    "name": "Durham University",
+    "nameZh": "杜伦大学",
+    "country": "uk",
+    "worldRank": 94,
+    "city": "Durham",
+    "tuitionPerYear": 27,
+    "livingPerYear": 10,
+    "totalCostAnnual": 37,
+    "gpaGate": 3.2,
+    "ieltsRequirement": "7.0 (单项不低于 6.0)",
+    "hotMajors": [
+      "法学",
+      "商科",
+      "哲学",
+      "教育学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 2,
+      "experience": 4
+    },
+    "applyUrl": "https://www.durham.ac.uk/study/postgraduate/",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/durham.jpg"
+  },
+  {
+    "id": "birmingham",
+    "name": "University of Birmingham",
+    "nameZh": "伯明翰大学",
+    "country": "uk",
+    "worldRank": 76,
+    "city": "Birmingham",
+    "tuitionPerYear": 25,
+    "livingPerYear": 10,
+    "totalCostAnnual": 35,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "商科",
+      "计算机科学",
+      "生命科学",
+      "法学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 3,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.birmingham.ac.uk/study/postgraduate",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/birmingham.jpg"
+  },
+  {
+    "id": "qmul",
+    "name": "Queen Mary University of London",
+    "nameZh": "伦敦玛丽女王大学",
+    "country": "uk",
+    "worldRank": 110,
+    "city": "London",
+    "tuitionPerYear": 28,
+    "livingPerYear": 12,
+    "totalCostAnnual": 40,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "法学",
+      "临床医学",
+      "计算机科学",
+      "英语语言学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 2,
+      "experience": 4
+    },
+    "applyUrl": "https://www.qmul.ac.uk/postgraduate/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/qmul.jpg"
+  },
+  {
+    "id": "berkeley",
+    "name": "University of California, Berkeley",
+    "nameZh": "加州大学伯克利分校",
+    "country": "us",
+    "worldRank": 17,
+    "city": "Berkeley",
+    "tuitionPerYear": 34,
+    "livingPerYear": 14,
+    "totalCostAnnual": 48,
+    "gpaGate": 3.5,
+    "ieltsRequirement": "7.0 (单项不低于 6.5)",
+    "hotMajors": [
+      "计算机科学",
+      "电子电气工程",
+      "生命科学",
+      "经济学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://grad.berkeley.edu/admissions/",
+    "materials": [
+      "成绩单",
+      "推荐信 3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "研究计划"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/berkeley.jpg"
+  },
+  {
+    "id": "chicago",
+    "name": "University of Chicago",
+    "nameZh": "芝加哥大学",
+    "country": "us",
+    "worldRank": 13,
+    "city": "Chicago",
+    "tuitionPerYear": 45,
+    "livingPerYear": 14,
+    "totalCostAnnual": 59,
+    "gpaGate": 3.8,
+    "ieltsRequirement": "7.0 (单项不低于 6.5)",
+    "hotMajors": [
+      "经济学",
+      "金融学",
+      "法学",
+      "心理学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://grad.uchicago.edu/admissions/",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "学术写作样本"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/chicago.jpg"
+  },
+  {
+    "id": "penn",
+    "name": "University of Pennsylvania",
+    "nameZh": "宾夕法尼亚大学",
+    "country": "us",
+    "worldRank": 15,
+    "city": "Philadelphia",
+    "tuitionPerYear": 46,
+    "livingPerYear": 14,
+    "totalCostAnnual": 60,
+    "gpaGate": 3.8,
+    "ieltsRequirement": "7.0 (单项不低于 6.5)",
+    "hotMajors": [
+      "商科",
+      "金融学",
+      "法学",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://admissions.upenn.edu/",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "GMAT/GRE 成绩（部分项目）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/penn.jpg"
+  },
+  {
+    "id": "cornell",
+    "name": "Cornell University",
+    "nameZh": "康奈尔大学",
+    "country": "us",
+    "worldRank": 16,
+    "city": "Ithaca",
+    "tuitionPerYear": 45,
+    "livingPerYear": 13,
+    "totalCostAnnual": 58,
+    "gpaGate": 3.7,
+    "ieltsRequirement": "7.0 (单项不低于 6.5)",
+    "hotMajors": [
+      "建筑学",
+      "生命科学",
+      "计算机科学",
+      "商科"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://gradschool.cornell.edu/admissions/",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "作品集（建筑类）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/cornell.jpg"
+  },
+  {
+    "id": "jhu",
+    "name": "Johns Hopkins University",
+    "nameZh": "约翰霍普金斯大学",
+    "country": "us",
+    "worldRank": 24,
+    "city": "Baltimore",
+    "tuitionPerYear": 45,
+    "livingPerYear": 13,
+    "totalCostAnnual": 58,
+    "gpaGate": 3.7,
+    "ieltsRequirement": "7.0 (单项不低于 6.5)",
+    "hotMajors": [
+      "生物医学",
+      "临床医学",
+      "公共卫生",
+      "国际关系"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://www.jhu.edu/admissions/",
+    "materials": [
+      "成绩单",
+      "推荐信 3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "研究计划"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/jhu.jpg"
+  },
+  {
+    "id": "duke",
+    "name": "Duke University",
+    "nameZh": "杜克大学",
+    "country": "us",
+    "worldRank": 62,
+    "city": "Durham",
+    "tuitionPerYear": 45,
+    "livingPerYear": 13,
+    "totalCostAnnual": 58,
+    "gpaGate": 3.6,
+    "ieltsRequirement": "7.0 (单项不低于 6.5)",
+    "hotMajors": [
+      "计算机科学",
+      "环境科学",
+      "心理学",
+      "生命科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://gradschool.duke.edu/admissions/",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/duke.jpg"
+  },
+  {
+    "id": "northwestern",
+    "name": "Northwestern University",
+    "nameZh": "西北大学",
+    "country": "us",
+    "worldRank": 42,
+    "city": "Evanston",
+    "tuitionPerYear": 45,
+    "livingPerYear": 14,
+    "totalCostAnnual": 59,
+    "gpaGate": 3.6,
+    "ieltsRequirement": "7.0 (单项不低于 6.5)",
+    "hotMajors": [
+      "传媒学",
+      "商科",
+      "计算机科学",
+      "新闻学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://www.tgs.northwestern.edu/admission/",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "写作样本"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/northwestern.jpg"
+  },
+  {
+    "id": "adelaide",
+    "name": "University of Adelaide",
+    "nameZh": "阿德莱德大学",
+    "country": "au",
+    "worldRank": 82,
+    "city": "Adelaide",
+    "tuitionPerYear": 22,
+    "livingPerYear": 10,
+    "totalCostAnnual": 32,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "临床医学",
+      "计算机科学",
+      "食品科学",
+      "商科"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 5,
+      "experience": 3
+    },
+    "applyUrl": "https://www.adelaide.edu.au/study/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/adelaide.jpg"
+  },
+  {
+    "id": "uwa",
+    "name": "University of Western Australia",
+    "nameZh": "西澳大学",
+    "country": "au",
+    "worldRank": 77,
+    "city": "Perth",
+    "tuitionPerYear": 22,
+    "livingPerYear": 10,
+    "totalCostAnnual": 32,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "环境科学",
+      "生命科学",
+      "商科",
+      "数据科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 5,
+      "experience": 3
+    },
+    "applyUrl": "https://www.uwa.edu.au/study",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/uwa.jpg"
+  },
+  {
+    "id": "tasmania",
+    "name": "University of Tasmania",
+    "nameZh": "塔斯马尼亚大学",
+    "country": "au",
+    "worldRank": 314,
+    "city": "Hobart",
+    "tuitionPerYear": 20,
+    "livingPerYear": 9,
+    "totalCostAnnual": 29,
+    "gpaGate": 2.8,
+    "ieltsRequirement": "6.0 (单项不低于 5.5)",
+    "hotMajors": [
+      "环境科学",
+      "生命科学",
+      "食品科学",
+      "公共卫生"
+    ],
+    "purposeFit": {
+      "employment": 3,
+      "phd": 3,
+      "immigration": 5,
+      "experience": 3
+    },
+    "applyUrl": "https://www.utas.edu.au/study",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/tasmania.jpg"
+  },
+  {
+    "id": "alberta",
+    "name": "University of Alberta",
+    "nameZh": "阿尔伯塔大学",
+    "country": "ca",
+    "worldRank": 94,
+    "city": "Edmonton",
+    "tuitionPerYear": 22,
+    "livingPerYear": 9,
+    "totalCostAnnual": 31,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "化学工程",
+      "生命科学",
+      "计算机科学",
+      "商科"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 5,
+      "experience": 3
+    },
+    "applyUrl": "https://www.ualberta.ca/admissions/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/alberta.jpg"
+  },
+  {
+    "id": "mcmaster",
+    "name": "McMaster University",
+    "nameZh": "麦克马斯特大学",
+    "country": "ca",
+    "worldRank": 173,
+    "city": "Hamilton",
+    "tuitionPerYear": 20,
+    "livingPerYear": 9,
+    "totalCostAnnual": 29,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "生物医学",
+      "临床医学",
+      "机械工程",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 5,
+      "experience": 3
+    },
+    "applyUrl": "https://www.mcmaster.ca/future-students/",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/mcmaster.jpg"
+  },
+  {
+    "id": "sfu",
+    "name": "Simon Fraser University",
+    "nameZh": "西蒙菲莎大学",
+    "country": "ca",
+    "worldRank": 308,
+    "city": "Burnaby",
+    "tuitionPerYear": 20,
+    "livingPerYear": 10,
+    "totalCostAnnual": 30,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "计算机科学",
+      "商科",
+      "传媒学",
+      "统计学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 3,
+      "immigration": 5,
+      "experience": 4
+    },
+    "applyUrl": "https://www.sfu.ca/students/admission.html",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/sfu.jpg"
+  },
+  {
+    "id": "polyu",
+    "name": "The Hong Kong Polytechnic University",
+    "nameZh": "香港理工大学",
+    "country": "hk",
+    "worldRank": 54,
+    "city": "Hong Kong",
+    "tuitionPerYear": 17,
+    "livingPerYear": 9,
+    "totalCostAnnual": 26,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "时装设计",
+      "工业设计",
+      "建筑学",
+      "土木工程"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 3,
+      "immigration": 3,
+      "experience": 5
+    },
+    "applyUrl": "https://www.polyu.edu.hk/study/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "作品集（设计类）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/polyu.jpg"
+  },
+  {
+    "id": "hkbu",
+    "name": "Hong Kong Baptist University",
+    "nameZh": "香港浸会大学",
+    "country": "hk",
+    "worldRank": 244,
+    "city": "Hong Kong",
+    "tuitionPerYear": 16,
+    "livingPerYear": 9,
+    "totalCostAnnual": 25,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "传媒学",
+      "数字媒体",
+      "商科",
+      "翻译与口译"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 3,
+      "immigration": 3,
+      "experience": 5
+    },
+    "applyUrl": "https://admissions.hkbu.edu.hk/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "作品集（传媒类）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/hkbu.jpg"
+  },
+  {
+    "id": "lingnan",
+    "name": "Lingnan University",
+    "nameZh": "岭南大学",
+    "country": "hk",
+    "worldRank": 720,
+    "city": "Hong Kong",
+    "tuitionPerYear": 15,
+    "livingPerYear": 9,
+    "totalCostAnnual": 24,
+    "gpaGate": 2.8,
+    "ieltsRequirement": "6.5 (单项不低于 5.5)",
+    "hotMajors": [
+      "商科",
+      "经济学",
+      "翻译与口译",
+      "哲学"
+    ],
+    "purposeFit": {
+      "employment": 3,
+      "phd": 3,
+      "immigration": 3,
+      "experience": 5
+    },
+    "applyUrl": "https://www.ln.edu.hk/admissions",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/lingnan.jpg"
+  },
+  {
+    "id": "eduhk",
+    "name": "The Education University of Hong Kong",
+    "nameZh": "香港教育大学",
+    "country": "hk",
+    "worldRank": 850,
+    "city": "Hong Kong",
+    "tuitionPerYear": 15,
+    "livingPerYear": 9,
+    "totalCostAnnual": 24,
+    "gpaGate": 2.8,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "教育学",
+      "心理学",
+      "音乐学",
+      "语言学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 3,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.eduhk.hk/acadprog/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "实习证明"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/eduhk.jpg"
+  },
+  {
+    "id": "snu",
+    "name": "Seoul National University",
+    "nameZh": "首尔大学",
+    "country": "kr",
+    "worldRank": 38,
+    "city": "Seoul",
+    "tuitionPerYear": 14,
+    "livingPerYear": 8,
+    "totalCostAnnual": 22,
+    "gpaGate": 3.3,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "计算机科学",
+      "法学",
+      "生命科学",
+      "经济学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://en.snu.ac.kr/admission",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/snu.jpg"
+  },
+  {
+    "id": "kaist",
+    "name": "Korea Advanced Institute of Science and Technology",
+    "nameZh": "韩国科学技术院",
+    "country": "kr",
+    "worldRank": 72,
+    "city": "Daejeon",
+    "tuitionPerYear": 15,
+    "livingPerYear": 7,
+    "totalCostAnnual": 22,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "计算机科学",
+      "电子电气工程",
+      "机械工程",
+      "数学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://admission.kaist.ac.kr/",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "研究计划"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/kaist.jpg"
+  },
+  {
+    "id": "yonsei",
+    "name": "Yonsei University",
+    "nameZh": "延世大学",
+    "country": "kr",
+    "worldRank": 50,
+    "city": "Seoul",
+    "tuitionPerYear": 15,
+    "livingPerYear": 7,
+    "totalCostAnnual": 22,
+    "gpaGate": 3.2,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "商科",
+      "生命科学",
+      "心理学",
+      "传媒学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://admission.yonsei.ac.kr/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/yonsei.jpg"
+  },
+  {
+    "id": "korea",
+    "name": "Korea University",
+    "nameZh": "高丽大学",
+    "country": "kr",
+    "worldRank": 61,
+    "city": "Seoul",
+    "tuitionPerYear": 15,
+    "livingPerYear": 7,
+    "totalCostAnnual": 22,
+    "gpaGate": 3.2,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "法学",
+      "商科",
+      "经济学",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://admission.korea.ac.kr/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/korea.jpg"
+  },
+  {
+    "id": "skku",
+    "name": "Sungkyunkwan University",
+    "nameZh": "成均馆大学",
+    "country": "kr",
+    "worldRank": 126,
+    "city": "Seoul",
+    "tuitionPerYear": 14,
+    "livingPerYear": 7,
+    "totalCostAnnual": 21,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.0 (单项不低于 5.5)",
+    "hotMajors": [
+      "计算机科学",
+      "电子电气工程",
+      "商科",
+      "材料科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://admission.skku.edu/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/skku.jpg"
+  },
+  {
+    "id": "hanyang",
+    "name": "Hanyang University",
+    "nameZh": "汉阳大学",
+    "country": "kr",
+    "worldRank": 159,
+    "city": "Seoul",
+    "tuitionPerYear": 14,
+    "livingPerYear": 7,
+    "totalCostAnnual": 21,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.0 (单项不低于 5.5)",
+    "hotMajors": [
+      "建筑学",
+      "机械工程",
+      "电子电气工程",
+      "工业设计"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://admission.hanyang.ac.kr/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "作品集（设计类）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/hanyang.jpg"
+  },
+  {
+    "id": "ewha",
+    "name": "Ewha Womans University",
+    "nameZh": "梨花女子大学",
+    "country": "kr",
+    "worldRank": 520,
+    "city": "Seoul",
+    "tuitionPerYear": 13,
+    "livingPerYear": 7,
+    "totalCostAnnual": 20,
+    "gpaGate": 2.8,
+    "ieltsRequirement": "6.0 (单项不低于 5.5)",
+    "hotMajors": [
+      "教育学",
+      "心理学",
+      "传媒学",
+      "时装设计"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 3,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://admission.ewha.ac.kr/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/ewha.jpg"
+  },
+  {
+    "id": "postech",
+    "name": "Pohang University of Science and Technology",
+    "nameZh": "浦项科技大学",
+    "country": "kr",
+    "worldRank": 102,
+    "city": "Pohang",
+    "tuitionPerYear": 13,
+    "livingPerYear": 7,
+    "totalCostAnnual": 20,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.0 (单项不低于 5.5)",
+    "hotMajors": [
+      "材料科学",
+      "化学",
+      "物理学",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 2
+    },
+    "applyUrl": "https://admission.postech.ac.kr/",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "研究计划"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/postech.jpg"
+  },
+  {
+    "id": "kyunghee",
+    "name": "Kyung Hee University",
+    "nameZh": "庆熙大学",
+    "country": "kr",
+    "worldRank": 331,
+    "city": "Seoul",
+    "tuitionPerYear": 13,
+    "livingPerYear": 7,
+    "totalCostAnnual": 20,
+    "gpaGate": 2.8,
+    "ieltsRequirement": "6.0 (单项不低于 5.5)",
+    "hotMajors": [
+      "酒店管理",
+      "音乐学",
+      "商科",
+      "国际关系"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 3,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://admission.khu.ac.kr/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/kyunghee.jpg"
+  },
+  {
+    "id": "um",
+    "name": "University of Malaya",
+    "nameZh": "马来亚大学",
+    "country": "my",
+    "worldRank": 58,
+    "city": "Kuala Lumpur",
+    "tuitionPerYear": 10,
+    "livingPerYear": 5,
+    "totalCostAnnual": 15,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.0 (单项不低于 5.5)",
+    "hotMajors": [
+      "计算机科学",
+      "商科",
+      "法学",
+      "临床医学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://study.um.edu.my/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/um.jpg"
+  },
+  {
+    "id": "ukm",
+    "name": "National University of Malaysia",
+    "nameZh": "马来西亚国立大学",
+    "country": "my",
+    "worldRank": 126,
+    "city": "Bangi",
+    "tuitionPerYear": 9,
+    "livingPerYear": 5,
+    "totalCostAnnual": 14,
+    "gpaGate": 2.8,
+    "ieltsRequirement": "6.0 (单项不低于 5.5)",
+    "hotMajors": [
+      "临床医学",
+      "电子电气工程",
+      "商科",
+      "教育学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.ukm.my/study/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/ukm.jpg"
+  },
+  {
+    "id": "usm",
+    "name": "Universiti Sains Malaysia",
+    "nameZh": "马来西亚理科大学",
+    "country": "my",
+    "worldRank": 134,
+    "city": "George Town",
+    "tuitionPerYear": 8,
+    "livingPerYear": 5,
+    "totalCostAnnual": 13,
+    "gpaGate": 2.8,
+    "ieltsRequirement": "6.0 (单项不低于 5.5)",
+    "hotMajors": [
+      "药学",
+      "物理学",
+      "计算机科学",
+      "环境科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://admission.usm.my/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/usm.jpg"
+  },
+  {
+    "id": "utm",
+    "name": "Universiti Teknologi Malaysia",
+    "nameZh": "马来西亚理工大学",
+    "country": "my",
+    "worldRank": 153,
+    "city": "Johor Bahru",
+    "tuitionPerYear": 8,
+    "livingPerYear": 5,
+    "totalCostAnnual": 13,
+    "gpaGate": 2.8,
+    "ieltsRequirement": "6.0 (单项不低于 5.5)",
+    "hotMajors": [
+      "土木工程",
+      "机械工程",
+      "电子电气工程",
+      "建筑学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 3
+    },
+    "applyUrl": "https://admission.utm.my/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/utm.jpg"
+  },
+  {
+    "id": "upm",
+    "name": "Universiti Putra Malaysia",
+    "nameZh": "马来西亚博特拉大学",
+    "country": "my",
+    "worldRank": 134,
+    "city": "Serdang",
+    "tuitionPerYear": 8,
+    "livingPerYear": 5,
+    "totalCostAnnual": 13,
+    "gpaGate": 2.8,
+    "ieltsRequirement": "6.0 (单项不低于 5.5)",
+    "hotMajors": [
+      "食品科学",
+      "环境科学",
+      "商科",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 3
+    },
+    "applyUrl": "https://admission.upm.edu.my/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/upm.jpg"
+  },
+  {
+    "id": "tokyo",
+    "name": "The University of Tokyo",
+    "nameZh": "东京大学",
+    "country": "jp",
+    "worldRank": 36,
+    "city": "Tokyo",
+    "tuitionPerYear": 5,
+    "livingPerYear": 10,
+    "totalCostAnnual": 15,
+    "gpaGate": 3.3,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "物理学",
+      "计算机科学",
+      "法学",
+      "生命科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://www.u-tokyo.ac.jp/en/admissions/",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/tokyo.jpg"
+  },
+  {
+    "id": "kyoto",
+    "name": "Kyoto University",
+    "nameZh": "京都大学",
+    "country": "jp",
+    "worldRank": 57,
+    "city": "Kyoto",
+    "tuitionPerYear": 5,
+    "livingPerYear": 9,
+    "totalCostAnnual": 14,
+    "gpaGate": 3.3,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "化学",
+      "物理学",
+      "生命科学",
+      "经济学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://www.kyoto-u.ac.jp/en/admissions",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/kyoto.jpg"
+  },
+  {
+    "id": "osaka",
+    "name": "Osaka University",
+    "nameZh": "大阪大学",
+    "country": "jp",
+    "worldRank": 91,
+    "city": "Osaka",
+    "tuitionPerYear": 5,
+    "livingPerYear": 9,
+    "totalCostAnnual": 14,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "临床医学",
+      "生物医学",
+      "机械工程",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://www.osaka-u.ac.jp/en/admissions",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/osaka.jpg"
+  },
+  {
+    "id": "tohoku",
+    "name": "Tohoku University",
+    "nameZh": "东北大学",
+    "country": "jp",
+    "worldRank": 109,
+    "city": "Sendai",
+    "tuitionPerYear": 5,
+    "livingPerYear": 8,
+    "totalCostAnnual": 13,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "材料科学",
+      "物理学",
+      "电子电气工程",
+      "机械工程"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://www.tohoku.ac.jp/en/admissions.html",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/tohoku.jpg"
+  },
+  {
+    "id": "nagoya",
+    "name": "Nagoya University",
+    "nameZh": "名古屋大学",
+    "country": "jp",
+    "worldRank": 164,
+    "city": "Nagoya",
+    "tuitionPerYear": 5,
+    "livingPerYear": 8,
+    "totalCostAnnual": 13,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "物理学",
+      "化学",
+      "机械工程",
+      "生命科学"
+    ],
+    "purposeFit": {
+      "employment": 3,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 3
+    },
+    "applyUrl": "https://en.nagoya-u.ac.jp/admission/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/nagoya.jpg"
+  },
+  {
+    "id": "tokutech",
+    "name": "Tokyo Institute of Technology",
+    "nameZh": "东京工业大学",
+    "country": "jp",
+    "worldRank": 85,
+    "city": "Tokyo",
+    "tuitionPerYear": 5,
+    "livingPerYear": 9,
+    "totalCostAnnual": 14,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "电子电气工程",
+      "机械工程",
+      "材料科学",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 1,
+      "experience": 2
+    },
+    "applyUrl": "https://www.titech.ac.jp/english/admissions/",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "研究计划"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/tokutech.jpg"
+  },
+  {
+    "id": "waseda",
+    "name": "Waseda University",
+    "nameZh": "早稻田大学",
+    "country": "jp",
+    "worldRank": 196,
+    "city": "Tokyo",
+    "tuitionPerYear": 10,
+    "livingPerYear": 10,
+    "totalCostAnnual": 20,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "商科",
+      "国际关系",
+      "传媒学",
+      "法学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 3,
+      "immigration": 1,
+      "experience": 4
+    },
+    "applyUrl": "https://www.waseda.jp/inst/admission/en/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/waseda.jpg"
+  },
+  {
+    "id": "epfl",
+    "name": "École Polytechnique Fédérale de Lausanne",
+    "nameZh": "洛桑联邦理工学院",
+    "country": "eu",
+    "worldRank": 22,
+    "city": "Lausanne",
+    "tuitionPerYear": 5,
+    "livingPerYear": 14,
+    "totalCostAnnual": 19,
+    "gpaGate": 3.5,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "电子电气工程",
+      "机械工程",
+      "计算机科学",
+      "材料科学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 2,
+      "experience": 3
+    },
+    "applyUrl": "https://www.epfl.ch/education/admission/",
+    "materials": [
+      "成绩单",
+      "推荐信 2-3 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "课程描述"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/epfl.jpg"
+  },
+  {
+    "id": "leiden",
+    "name": "Leiden University",
+    "nameZh": "莱顿大学",
+    "country": "eu",
+    "worldRank": 119,
+    "city": "Leiden",
+    "tuitionPerYear": 12,
+    "livingPerYear": 10,
+    "totalCostAnnual": 22,
+    "gpaGate": 3.2,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "法学",
+      "国际关系",
+      "语言学",
+      "生命科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 2,
+      "experience": 4
+    },
+    "applyUrl": "https://www.universiteitleiden.nl/en/education/study-programmes",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/leiden.jpg"
+  },
+  {
+    "id": "uva",
+    "name": "University of Amsterdam",
+    "nameZh": "阿姆斯特丹大学",
+    "country": "eu",
+    "worldRank": 53,
+    "city": "Amsterdam",
+    "tuitionPerYear": 13,
+    "livingPerYear": 11,
+    "totalCostAnnual": 24,
+    "gpaGate": 3.3,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "传媒学",
+      "心理学",
+      "商科",
+      "经济学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 2,
+      "experience": 4
+    },
+    "applyUrl": "https://www.uva.nl/en/education/admission-and-application/admission-and-application.html",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/uva.jpg"
+  },
+  {
+    "id": "kuleuven",
+    "name": "KU Leuven",
+    "nameZh": "鲁汶大学",
+    "country": "eu",
+    "worldRank": 60,
+    "city": "Leuven",
+    "tuitionPerYear": 6,
+    "livingPerYear": 10,
+    "totalCostAnnual": 16,
+    "gpaGate": 3.2,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "电子电气工程",
+      "生物医学",
+      "计算机科学",
+      "法学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 5,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.kuleuven.be/english/application/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/kuleuven.jpg"
+  },
+  {
+    "id": "polimi",
+    "name": "Politecnico di Milano",
+    "nameZh": "米兰理工大学",
+    "country": "eu",
+    "worldRank": 98,
+    "city": "Milan",
+    "tuitionPerYear": 3,
+    "livingPerYear": 9,
+    "totalCostAnnual": 12,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.0 (单项不低于 5.5)",
+    "hotMajors": [
+      "建筑学",
+      "工业设计",
+      "土木工程",
+      "机械工程"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.polimi.it/en/admissions",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "作品集（设计类）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/polimi.jpg"
+  },
+  {
+    "id": "tuwien",
+    "name": "TU Wien",
+    "nameZh": "维也纳工业大学",
+    "country": "eu",
+    "worldRank": 197,
+    "city": "Vienna",
+    "tuitionPerYear": 2,
+    "livingPerYear": 9,
+    "totalCostAnnual": 11,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "土木工程",
+      "机械工程",
+      "电子电气工程",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.tuwien.at/en/studying/admission",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/tuwien.jpg"
+  },
+  {
+    "id": "parissaclay",
+    "name": "Université Paris-Saclay",
+    "nameZh": "巴黎萨克雷大学",
+    "country": "eu",
+    "worldRank": 70,
+    "city": "Gif-sur-Yvette",
+    "tuitionPerYear": 3,
+    "livingPerYear": 11,
+    "totalCostAnnual": 14,
+    "gpaGate": 3.3,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "数学",
+      "物理学",
+      "计算机科学",
+      "生物医学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 2,
+      "experience": 4
+    },
+    "applyUrl": "https://www.universite-paris-saclay.fr/en/admissions",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "课程描述"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/parissaclay.jpg"
+  },
+  {
+    "id": "sorbonne",
+    "name": "Sorbonne University",
+    "nameZh": "索邦大学",
+    "country": "eu",
+    "worldRank": 72,
+    "city": "Paris",
+    "tuitionPerYear": 3,
+    "livingPerYear": 11,
+    "totalCostAnnual": 14,
+    "gpaGate": 3.3,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "临床医学",
+      "数学",
+      "物理学",
+      "语言学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 2,
+      "experience": 4
+    },
+    "applyUrl": "https://www.sorbonne-universite.fr/en/admissions",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "学术写作样本"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/sorbonne.jpg"
+  },
+  {
+    "id": "copenhagen",
+    "name": "University of Copenhagen",
+    "nameZh": "哥本哈根大学",
+    "country": "eu",
+    "worldRank": 101,
+    "city": "Copenhagen",
+    "tuitionPerYear": 8,
+    "livingPerYear": 12,
+    "totalCostAnnual": 20,
+    "gpaGate": 3.2,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "生命科学",
+      "临床医学",
+      "食品科学",
+      "环境科学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 5,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.ku.dk/english/application/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/copenhagen.jpg"
+  },
+  {
+    "id": "kth",
+    "name": "KTH Royal Institute of Technology",
+    "nameZh": "瑞典皇家理工学院",
+    "country": "eu",
+    "worldRank": 78,
+    "city": "Stockholm",
+    "tuitionPerYear": 10,
+    "livingPerYear": 10,
+    "totalCostAnnual": 20,
+    "gpaGate": 3.3,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "电子电气工程",
+      "机械工程",
+      "土木工程",
+      "计算机科学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.kth.se/en/studies/master/admissions",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/kth.jpg"
+  },
+  {
+    "id": "aalto",
+    "name": "Aalto University",
+    "nameZh": "阿尔托大学",
+    "country": "eu",
+    "worldRank": 114,
+    "city": "Helsinki",
+    "tuitionPerYear": 10,
+    "livingPerYear": 10,
+    "totalCostAnnual": 20,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "工业设计",
+      "计算机科学",
+      "建筑学",
+      "电子电气工程"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.aalto.fi/en/admissions",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "作品集（设计类）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/aalto.jpg"
+  },
+  {
+    "id": "trinity",
+    "name": "Trinity College Dublin",
+    "nameZh": "都柏林圣三一大学",
+    "country": "eu",
+    "worldRank": 75,
+    "city": "Dublin",
+    "tuitionPerYear": 15,
+    "livingPerYear": 11,
+    "totalCostAnnual": 26,
+    "gpaGate": 3.3,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "计算机科学",
+      "商科",
+      "英语语言学",
+      "临床医学"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.tcd.ie/study/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/trinity.jpg"
+  },
+  {
+    "id": "bocconi",
+    "name": "Bocconi University",
+    "nameZh": "博科尼大学",
+    "country": "eu",
+    "worldRank": 130,
+    "city": "Milan",
+    "tuitionPerYear": 16,
+    "livingPerYear": 11,
+    "totalCostAnnual": 27,
+    "gpaGate": 3.3,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "金融学",
+      "经济学",
+      "商科",
+      "数据科学"
+    ],
+    "purposeFit": {
+      "employment": 5,
+      "phd": 4,
+      "immigration": 2,
+      "experience": 3
+    },
+    "applyUrl": "https://www.unibocconi.eu/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩",
+      "GMAT/GRE 成绩（部分项目）"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/bocconi.jpg"
+  },
+  {
+    "id": "groningen",
+    "name": "University of Groningen",
+    "nameZh": "格罗宁根大学",
+    "country": "eu",
+    "worldRank": 147,
+    "city": "Groningen",
+    "tuitionPerYear": 12,
+    "livingPerYear": 10,
+    "totalCostAnnual": 22,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "生命科学",
+      "经济学",
+      "心理学",
+      "国际关系"
+    ],
+    "purposeFit": {
+      "employment": 4,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 4
+    },
+    "applyUrl": "https://www.rug.nl/admissions",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/groningen.jpg"
+  },
+  {
+    "id": "vienna",
+    "name": "University of Vienna",
+    "nameZh": "维也纳大学",
+    "country": "eu",
+    "worldRank": 152,
+    "city": "Vienna",
+    "tuitionPerYear": 2,
+    "livingPerYear": 9,
+    "totalCostAnnual": 11,
+    "gpaGate": 3.0,
+    "ieltsRequirement": "6.5 (单项不低于 6.0)",
+    "hotMajors": [
+      "心理学",
+      "哲学",
+      "语言学",
+      "经济学"
+    ],
+    "purposeFit": {
+      "employment": 3,
+      "phd": 4,
+      "immigration": 3,
+      "experience": 5
+    },
+    "applyUrl": "https://studieren.univie.ac.at/en/",
+    "materials": [
+      "成绩单",
+      "推荐信 2 封",
+      "个人陈述",
+      "CV",
+      "语言成绩"
+    ],
+    "steps": [
+      "查询目标专业页面",
+      "注册申请系统",
+      "填写申请表并上传材料",
+      "缴纳申请费",
+      "等待录取结果"
+    ],
+    "image": "images/schools/vienna.jpg"
   }
 ]
