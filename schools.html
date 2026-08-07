@@ -13,13 +13,14 @@
     <div id="filters"></div>
     <input id="search" placeholder="搜索学校名/专业">
     <div id="list"></div>
+    <div class="schools-mail">没有心仪的学校？欢迎把你的情况发邮件到 <a href="mailto:juice99949@qq.com">juice99949@qq.com</a>，我们为你进一步推荐匹配的院校。</div>
   </main>
   <footer id="footer"></footer>
   <script src="js/common.js"></script>
   <script src="js/data-loader.js"></script>
   <script>
     Nav.render("schools"); Nav.footer();
-    const countryNames = { all:"全部", uk:"英国", us:"美国", au:"澳大利亚", ca:"加拿大", hk:"香港", sg:"新加坡", eu:"欧洲" };
+    const countryNames = { all:"全部", uk:"英国", us:"美国", au:"澳大利亚", ca:"加拿大", hk:"香港", sg:"新加坡", eu:"欧洲", kr:"韩国", my:"马来西亚", jp:"日本" };
     let all = [];
     let curCountry = "all";
     async function init() {

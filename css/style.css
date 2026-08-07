@@ -10,9 +10,9 @@ body { background:var(--bg); color:var(--text); font-family:"PingFang SC","Micro
   --nav-h: 42px;
   --pill-pad-x: 18px;
   --pill-gap: 3px;
-  --base: #1e3a8a;        /* 胶囊条底色（深蓝主色） */
+  --base: #000000;        /* 胶囊条底色（iPhone 灵动岛黑） */
   --pill-bg: #ffffff;     /* 白色 pills */
-  --pill-text: #1e3a8a;   /* pill 文字 */
+  --pill-text: #000000;   /* pill 文字 */
   --hover-text: #ffffff;  /* hover 后文字 */
   --ease: cubic-bezier(0.33, 1, 0.68, 1); /* power3.easeOut 近似 */
   width: max-content;
@@ -28,7 +28,7 @@ body { background:var(--bg); color:var(--text); font-family:"PingFang SC","Micro
   height: var(--nav-h);
   background: var(--base);
   border-radius: 9999px;
-  box-shadow: 0 4px 18px rgba(30,58,138,.22);
+  box-shadow: 0 4px 18px rgba(0,0,0,.25);
 }
 .pill-logo {
   width: var(--nav-h);
@@ -41,7 +41,7 @@ body { background:var(--bg); color:var(--text); font-family:"PingFang SC","Micro
   justify-content: center;
   overflow: hidden;
   margin-right: 8px;
-  box-shadow: 0 4px 18px rgba(30,58,138,.22);
+  box-shadow: 0 4px 18px rgba(0,0,0,.25);
   text-decoration: none;
 }
 .pill-logo-icon {
@@ -123,18 +123,7 @@ body { background:var(--bg); color:var(--text); font-family:"PingFang SC","Micro
 }
 .pill:hover .pill-label { transform: translateY(-160%); }
 .pill:hover .pill-label-hover { transform: translateY(0); opacity: 1; }
-.pill.is-active::after {
-  content: '';
-  position: absolute;
-  bottom: 3px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 8px;
-  height: 8px;
-  background: var(--base);
-  border-radius: 50%;
-  z-index: 4;
-}
+.pill.is-active .pill-label { font-weight: 800; }
 /* 移动端：汉堡按钮 + 弹出面板 */
 .desktop-only { display: block; }
 .mobile-only { display: none; }
@@ -221,6 +210,9 @@ footer { border-top:1px solid var(--border); padding:20px 0; margin-top:40px; co
         color:var(--text); font-size:14px; cursor:pointer; transition:all .2s; }
 .chip:hover { border-color:var(--primary); color:var(--primary); }
 .chip.on { background:var(--primary); border-color:var(--primary); color:#fff; }
+.schools-mail { margin:24px 0 8px; padding:16px 18px; background:#f5f7ff; border:1px solid #dbe3ff;
+  border-radius:var(--radius); color:var(--text); font-size:15px; text-align:center; }
+.schools-mail a { color:var(--primary); font-weight:600; text-decoration:none; }
 #search { margin-bottom:20px; }
 #list { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; margin-bottom:40px; }
 .school-card { display:block; text-decoration:none; color:inherit; padding:0; margin:0; overflow:hidden;

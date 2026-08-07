@@ -20,7 +20,7 @@
       const id = new URLSearchParams(location.search).get("id");
       const s = await Loader.schoolById(id);
       if (!s) { document.getElementById("detail").innerHTML = `<p>未找到该学校 <a href="schools.html">返回学校库</a></p>`; return; }
-      const countryNames = { uk:"英国", us:"美国", au:"澳大利亚", ca:"加拿大", hk:"香港", sg:"新加坡", eu:"欧洲" };
+      const countryNames = { uk:"英国", us:"美国", au:"澳大利亚", ca:"加拿大", hk:"香港", sg:"新加坡", eu:"欧洲", kr:"韩国", my:"马来西亚", jp:"日本" };
       const row = (label, v) => `<tr><td>${label}</td><td>${v ?? '<span class="muted">整理中</span>'}</td></tr>`;
       document.title = `${s.nameZh} · 留学自测`;
       document.getElementById("detail").innerHTML = `

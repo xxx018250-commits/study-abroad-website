@@ -4,7 +4,7 @@ const root = path.join(__dirname, "..", "data");
 const errors = [];
 function load(name) { return JSON.parse(fs.readFileSync(path.join(root, name), "utf8")); }
 const schools = load("schools.json");
-const countries = ["uk","us","au","ca","hk","sg","eu"];
+const countries = ["uk","us","au","ca","hk","sg","eu","kr","my","jp"];
 const purposes = ["employment","phd","immigration","experience"];
 if (!Array.isArray(schools) || schools.length < 5) errors.push("schools.json 需至少 5 所");
 for (const s of schools) {

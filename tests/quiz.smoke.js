@@ -50,6 +50,7 @@ const localStorage = {
 };
 const sandbox = {
   console, alert: msg => alerts.push(String(msg)), document, localStorage, st, setTimeout, storage, alerts,
+  location: { href: "" },
   process: { exit: () => { throw new Error("smoke: process.exit 触发（测试失败标记）"); } },
   store: {
     get(k, d) { try { const v = JSON.parse(storage[k]); return v ?? d; } catch { return d; } },
@@ -94,16 +95,15 @@ vm.runInContext(`
   renderResult({ reach: [], match: [], safety: [] });
   ok(document.getElementById("result").innerHTML.includes("暂无推荐"), "renderResult 全空提示");
 
-  // 3. startQuiz 完整输入（4.0 制，勾选不限 → countries=[]）
+  // 3. startQuiz 完整输入（4.0 制，勾选不限 → countries=[]）→ 保存 quiz:last 并跳转结果页
   document.getElementById("major").value = st.major;
   document.getElementById("gpa").value = st.gpa;
   document.getElementById("budget").value = st.budget;
   startQuiz();
   await wait();
-  const html2 = document.getElementById("result").innerHTML;
-  ok(html2.includes("冲刺院校") && html2.includes("匹配院校"), "startQuiz 完整流程出结果");
   ok(storage["quiz:last"] && JSON.parse(storage["quiz:last"]).gpa === 3.6, "quiz:last 已保存且 gpa=3.6");
   ok(JSON.parse(storage["quiz:last"]).countries.length === 0, "勾选不限 → countries 为空");
+  ok(location.href === "quiz-result.html", "startQuiz 跳转到推荐结果页");
 
   // 4. 校验分支
   alerts.length = 0;

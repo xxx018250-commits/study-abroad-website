@@ -19,10 +19,9 @@ for p in pages:
         if not os.path.exists(os.path.join(root, m)):
             errors.append(f"{p}: 缺失 {m}")
 
-# banner 引用（index.html 应有 banner-home.svg）
-idx = open("index.html", encoding="utf-8").read()
-if "banner-home.svg" not in idx:
-    errors.append("index.html: 未引用 banner-home.svg")
+# banner 检查（首页已改为全屏 WebGL 动画背景，不再强制引用 banner-home.svg，文件存在即可）
+if not os.path.exists(os.path.join(root, "images/banner/banner-home.svg")):
+    errors.append("缺失 images/banner/banner-home.svg")
 if "banner-ielts.svg" not in open("ielts.html", encoding="utf-8").read():
     errors.append("ielts.html: 未引用 banner-ielts.svg")
 

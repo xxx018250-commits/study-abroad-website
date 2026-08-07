@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>推荐结果 · 留学自测</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .qr-tip { color:var(--muted); font-size:14px; margin:6px 0 18px; }
+    .qr-actions { display:flex; gap:12px; flex-wrap:wrap; margin:8px 0 24px; }
+    .qr-tier { margin-bottom:26px; }
+    .qr-tier h2 { font-size:19px; color:var(--primary); margin-bottom:4px; }
+    .qr-tier .sub { color:var(--muted); font-size:13px; margin-bottom:12px; }
+    .qr-item { display:flex; align-items:center; gap:14px; padding:14px 18px;
+      border:1px solid var(--border); border-radius:var(--radius); margin-bottom:10px;
+      background:#fff; text-decoration:none; color:inherit; transition:box-shadow .2s, transform .2s; }
+    .qr-item:hover { box-shadow:0 4px 14px rgba(30,58,138,.14); transform:translateY(-1px); }
+    .qr-num { width:30px; height:30px; flex-shrink:0; border-radius:50%;
+      background:var(--primary); color:#fff; display:flex; align-items:center; justify-content:center;
+      font-weight:700; font-size:15px; }
+    .qr-main { flex:1; min-width:0; }
+    .qr-main h3 { font-size:16px; color:var(--primary); }
+    .qr-main h3 small { font-weight:400; color:var(--muted); }
+    .qr-meta { font-size:13px; color:var(--muted); margin-top:2px; }
+    .qr-score { text-align:right; flex-shrink:0; }
+    .qr-score b { display:block; font-size:20px; color:var(--primary); }
+    .qr-score span { font-size:12px; color:var(--muted); }
+    .qr-mail { margin-top:30px; padding:18px 20px; background:#f5f7ff; border:1px solid #dbe3ff;
+      border-radius:var(--radius); color:var(--text); font-size:15px; text-align:center; }
+    .qr-mail a { color:var(--primary); font-weight:600; text-decoration:none; }
+    @media (max-width:768px){ .qr-item { flex-wrap:wrap; } .qr-score { width:100%; text-align:left; } }
+  </style>
+</head>
+<body>
+  <header id="nav"></header>
+  <main class="container">
+    <h1>为你推荐的院校</h1>
+    <p class="qr-tip">根据你的本科专业、GPA、预算与留学目的，为你生成冲刺 / 匹配 / 保底三档推荐。</p>
+    <div class="qr-actions">
+      <a class="btn" href="quiz.html">重新自测</a>
+      <a class="btn secondary" href="schools.html">浏览全部学校库</a>
+    </div>
+    <div id="qr-result"></div>
+    <div class="qr-mail">没有心仪的学校？欢迎把你的情况发邮件到 <a href="mailto:juice99949@qq.com">juice99949@qq.com</a>，我们为你进一步推荐匹配的院校。</div>
+  </main>
+  <footer id="footer"></footer>
+  <script src="js/common.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/recommend.js"></script>
+  <script>
+    Nav.render("quiz"); Nav.footer();
+    const COUNTRY_LABELS = { uk:"英国", us:"美国", au:"澳大利亚", ca:"加拿大", hk:"香港", sg:"新加坡", eu:"欧洲", kr:"韩国", my:"马来西亚", jp:"日本" };
+    const majorsMap = {};
+
+    async function init() {
+      const last = store.get("quiz:last", null);
+      if (!last) {
+        document.getElementById("qr-result").innerHTML =
+          `<div class="card"><h2>还没有自测记录</h2><p class="muted">请先完成 <a href="quiz.html">选校自测问卷</a>，再查看推荐结果。</p></div>`;
+        return;
+      }
+      try {
+        Object.assign(majorsMap, await Loader.loadJSON("data/majors.json"));
+        const schools = await Loader.allSchools();
+        renderResult(Recommend.recommend(schools, last, majorsMap));
+      } catch (e) {
+        document.getElementById("qr-result").innerHTML =
+          '<p class="muted">推荐计算失败，请刷新重试。</p>';
+      }
+    }
+
+    function renderResult(buckets) {
+      const labels = { reach: "冲刺院校", match: "匹配院校", safety: "保底院校" };
+      const subs = {
+        reach: "略高于你当前背景，值得冲刺的院校",
+        match: "与你的背景高度匹配的院校",
+        safety: "稳妥保底、录取把握较大的院校",
+      };
+      const empty = `<p class="muted">该档暂无推荐，可尝试放宽预算或调整目标。</p>`;
+      const html = ["reach", "match", "safety"].map(k => `
+        <section class="qr-tier">
+          <h2>${labels[k]} <small class="muted">(${buckets[k].length})</small></h2>
+          <p class="sub">${subs[k]}</p>
+          ${buckets[k].length ? buckets[k].map(({ school, score }, i) => `
+            <a class="qr-item" href="school.html?id=${school.id}">
+              <span class="qr-num">${i + 1}</span>
+              <div class="qr-main">
+                <h3>${school.nameZh} <small>${school.name}</small></h3>
+                <div class="qr-meta">${COUNTRY_LABELS[school.country] || school.country} · QS ${school.worldRank} ·
+                  年均 ${school.totalCostAnnual} 万元 · 雅思 ${school.ieltsRequirement} ·
+                  推荐方向：${school.hotMajors.slice(0, 2).join("、")}</div>
+              </div>
+              <div class="qr-score"><b>${Math.round(score)}</b><span>匹配度</span></div>
+            </a>`).join("") : empty}
+        </section>`).join("");
+      document.getElementById("qr-result").innerHTML = html;
+    }
+
+    init();
+  </script>
+</body>
+</html>

@@ -3,68 +3,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>留学自测 · 面向中国大陆本科生的留学自测与申请指南</title>
+  <title>留学自测 · To See The World With Your Own Feet</title>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* 首页：全屏 WebGL 动画背景 + 居中英文大字 */
+    body.home { background:#0d1b4c; min-height:100vh; display:flex; flex-direction:column; }
+    #hero-bg { position:fixed; inset:0; z-index:0; pointer-events:none; }
+    #hero-bg canvas { width:100%; height:100%; display:block; }
+    body.home header#nav { position:relative; z-index:2; }
+    body.home main.hero-home { position:relative; z-index:1; flex:1;
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+      text-align:center; padding:30px 20px 60px; }
+    .hero-title {
+      color:#fff; font-size:clamp(30px, 5.5vw, 62px); font-weight:800;
+      line-height:1.25; letter-spacing:2px; text-shadow:0 4px 24px rgba(0,0,0,.35);
+      margin:0;
+    }
+    .hero-title .accent { color:#ffd166; }
+    .hero-sub { color:rgba(255,255,255,.92); font-size:clamp(15px, 2vw, 19px);
+      margin-top:22px; letter-spacing:1px; text-shadow:0 2px 10px rgba(0,0,0,.3); }
+    .hero-cta { display:flex; gap:16px; margin-top:36px; flex-wrap:wrap; justify-content:center; }
+    .hero-btn {
+      padding:14px 34px; font-size:16px; border-radius:9999px; font-weight:600;
+      background:#fff; color:#0d1b4c; border:2px solid #fff; transition:transform .2s, box-shadow .2s;
+      box-shadow:0 6px 24px rgba(0,0,0,.25);
+    }
+    .hero-btn:hover { transform:translateY(-2px); box-shadow:0 10px 30px rgba(0,0,0,.35); }
+    .hero-btn.ghost { background:transparent; color:#fff; }
+    .hero-count { color:rgba(255,255,255,.75); font-size:14px; margin-top:30px; letter-spacing:.5px; }
+    body.home footer { border-color:rgba(255,255,255,.18); color:rgba(255,255,255,.65); }
+    @media (max-width:768px){ body.home main.hero-home { padding:20px 16px 40px; } }
+  </style>
 </head>
-<body>
+<body class="home">
   <header id="nav"></header>
-  <main class="container">
-    <section class="hero">
-      <h1>留学自测</h1>
-      <p class="tagline">面向中国大陆本科生的留学自测与申请指南</p>
-    </section>
 
-    <img class="banner" src="images/banner/banner-home.svg" alt="留学自测 · 从选校、申请到雅思备考的一站式指南" loading="lazy">
+  <div id="hero-bg" aria-hidden="true">
+    <canvas id="acid"></canvas>
+  </div>
 
-    <section class="entries">
-      <div class="grid grid-3">
-        <div class="card entry-card">
-          <div class="entry-icon">🧭</div>
-          <h3>自测推荐</h3>
-          <p>填写 4 步问卷，按 GPA、预算与留学目的，自动推荐冲刺、匹配、保底三档院校。</p>
-          <a class="btn" href="quiz.html">开始自测</a>
-        </div>
-        <div class="card entry-card">
-          <div class="entry-icon">🏫</div>
-          <h3>学校库</h3>
-          <p>按国家筛选主流院校，速览 QS 排名、年均花费与雅思要求，一键直达官方申请页。</p>
-          <a class="btn" href="schools.html">浏览学校</a>
-        </div>
-        <div class="card entry-card">
-          <div class="entry-icon">🗺️</div>
-          <h3>申请流程</h3>
-          <p>从申请时间线、材料清单到签证行前，一站掌握英港澳美加新欧的通用申请要点。</p>
-          <a class="btn" href="process.html">查看流程</a>
-        </div>
-        <div class="card entry-card">
-          <div class="entry-icon">✍️</div>
-          <h3>CV 与文书</h3>
-          <p>在线填写信息，一键生成可编辑的 CV 与个人陈述，并导出 PDF 提交申请。</p>
-          <div class="entry-links">
-            <a class="btn" href="cv.html">生成 CV</a>
-            <a class="btn secondary" href="ps.html">生成文书</a>
-          </div>
-        </div>
-        <div class="card entry-card">
-          <div class="entry-icon">🎧</div>
-          <h3>雅思备考</h3>
-          <p>经典书籍、B 站 UP 主、听说读写视频与分档备考路径，还有个性化周计划。</p>
-          <a class="btn" href="ielts.html">开始备考</a>
-        </div>
-      </div>
-      <p class="count muted">已收录 <span id="schoolCount">加载中…</span> 所主流院校，信息持续更新中。</p>
-    </section>
+  <main class="hero-home">
+    <h1 class="hero-title">TO SEE THE WORLD<br>WITH YOUR OWN FEET</h1>
+    <p class="hero-sub">选校 · 申请 · 文书 · 雅思 —— 面向中国大陆本科生的一站式留学自测指南</p>
+    <div class="hero-cta">
+      <a class="hero-btn" href="quiz.html">开始选校自测</a>
+      <a class="hero-btn ghost" href="schools.html">浏览学校库</a>
+    </div>
+    <p class="hero-count">已收录 <span id="schoolCount">…</span> 所主流院校 · 覆盖 10+ 国家与地区</p>
   </main>
+
   <footer id="footer"></footer>
+
   <script src="js/common.js"></script>
   <script src="js/data-loader.js"></script>
+  <script src="js/acid-squares.js"></script>
   <script>
     Nav.render("home"); Nav.footer();
-    Loader.allSchools().then(list => {
-      document.getElementById("schoolCount").textContent = list.length;
-    }).catch(() => {
-      document.getElementById("schoolCount").textContent = "—";
+    AcidSquares.init(document.getElementById("acid"), {
+      color1: "#3b5bdb",   /* 亮蓝 · 与站点主色同色系 */
+      color2: "#7aa2ff",   /* 浅蓝 */
+      color3: "#ffffff",   /* 白高光 */
+      detail: "medium", speed: 0.7, waveDepth: 1, zoom: 1.3, density: 10.0,
+      glow: 1.0, exposure: 2700, spread: 0.3, stepSize: 0.002,
+      contrast: 1, brightness: 1.0, mouseInteraction: true,
+      mouseStrength: 0.1, mouseRadius: 0.35, grain: true, grainIntensity: 0.05,
     });
+    Loader.allSchools()
+      .then(list => { document.getElementById("schoolCount").textContent = list.length; })
+      .catch(() => { document.getElementById("schoolCount").textContent = "40"; });
   </script>
 </body>
 </html>

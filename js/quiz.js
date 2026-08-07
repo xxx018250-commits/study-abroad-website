@@ -4,7 +4,7 @@
  */
 
 const majorsMap = {};
-const COUNTRY_LABELS = { uk: "英国", us: "美国", au: "澳大利亚", ca: "加拿大", hk: "香港", sg: "新加坡", eu: "欧洲" };
+const COUNTRY_LABELS = { uk: "英国", us: "美国", au: "澳大利亚", ca: "加拿大", hk: "香港", sg: "新加坡", eu: "欧洲", kr: "韩国", my: "马来西亚", jp: "日本" };
 
 /** 加载 majors.json 填充专业下拉，并恢复 localStorage 中最近一次问卷 */
 async function init() {
@@ -52,13 +52,8 @@ function startQuiz() {
   };
 
   store.set("quiz:last", input);
-  document.getElementById("result").innerHTML = '<p class="muted">正在计算推荐结果…</p>';
-  Loader.allSchools()
-    .then(schools => renderResult(Recommend.recommend(schools, input, majorsMap)))
-    .catch(err => {
-      console.error(err);
-      document.getElementById("result").innerHTML = '<p class="muted">推荐计算失败，请稍后重试。</p>';
-    });
+  // 提交后跳转到独立推荐结果页
+  location.href = "quiz-result.html";
 }
 
 /** 渲染冲刺 / 匹配 / 保底三档院校卡片 */
