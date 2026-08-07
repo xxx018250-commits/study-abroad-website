@@ -10,10 +10,43 @@
   <header id="nav"></header>
   <main class="container">
     <h1>学校库</h1>
-    <p>待实现</p>
+    <div id="filters"></div>
+    <input id="search" placeholder="搜索学校名/专业">
+    <div id="list"></div>
   </main>
   <footer id="footer"></footer>
   <script src="js/common.js"></script>
-  <script>Nav.render("schools"); Nav.footer();</script>
+  <script src="js/data-loader.js"></script>
+  <script>
+    Nav.render("schools"); Nav.footer();
+    const countryNames = { all:"全部", uk:"英国", us:"美国", au:"澳大利亚", ca:"加拿大", hk:"香港", sg:"新加坡", eu:"欧洲" };
+    let all = [];
+    let curCountry = "all";
+    async function init() {
+      all = await Loader.allSchools();
+      renderFilters();
+      apply();
+    }
+    function renderFilters() {
+      document.getElementById("filters").innerHTML =
+        Object.entries(countryNames).map(([k,v]) => `<button class="chip ${k===curCountry?"on":""}" onclick="setCountry('${k}')">${v}</button>`).join("");
+    }
+    function setCountry(c) { curCountry = c; renderFilters(); apply(); }
+    function apply() {
+      const kw = document.getElementById("search").value.trim().toLowerCase();
+      let list = all.filter(s => curCountry === "all" || s.country === curCountry);
+      if (kw) list = list.filter(s => s.name.toLowerCase().includes(kw) || s.nameZh.includes(kw) || s.hotMajors.some(m => m.includes(kw)));
+      document.getElementById("list").innerHTML = list.map(s => `
+        <a class="card school-card" href="school.html?id=${s.id}">
+          <img loading="lazy" src="${s.image}" alt="${s.nameZh}" onerror="this.style.display='none'">
+          <h3>${s.nameZh}</h3>
+          <p class="muted">${s.name} · ${countryNames[s.country]} · QS ${s.worldRank}</p>
+          <p>年均花费 ${s.totalCostAnnual} 万元 · 雅思 ${s.ieltsRequirement}</p>
+          <p class="muted">热门专业: ${s.hotMajors.slice(0,3).join("、")}</p>
+        </a>`).join("") || `<p>没有匹配的学校</p>`;
+    }
+    document.getElementById("search").addEventListener("input", apply);
+    init();
+  </script>
 </body>
 </html>
