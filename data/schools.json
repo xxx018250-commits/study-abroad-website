@@ -1687,7 +1687,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/glasgow.jpg"
+    "image": "images/schools/glasgow.png"
   },
   {
     "id": "southampton",
@@ -1852,7 +1852,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/durham.jpg"
+    "image": "images/schools/durham.png"
   },
   {
     "id": "birmingham",
@@ -1893,7 +1893,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/birmingham.jpg"
+    "image": "images/schools/birmingham.png"
   },
   {
     "id": "qmul",
@@ -1976,7 +1976,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/berkeley.jpg"
+    "image": "images/schools/berkeley.png"
   },
   {
     "id": "chicago",
@@ -2060,7 +2060,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/penn.jpg"
+    "image": "images/schools/penn.png"
   },
   {
     "id": "cornell",
@@ -2102,7 +2102,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/cornell.jpg"
+    "image": "images/schools/cornell.png"
   },
   {
     "id": "jhu",
@@ -2268,7 +2268,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/adelaide.jpg"
+    "image": "images/schools/adelaide.png"
   },
   {
     "id": "uwa",
@@ -2350,7 +2350,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/tasmania.jpg"
+    "image": "images/schools/tasmania.png"
   },
   {
     "id": "alberta",
@@ -2391,7 +2391,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/alberta.jpg"
+    "image": "images/schools/alberta.png"
   },
   {
     "id": "mcmaster",
@@ -2432,7 +2432,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/mcmaster.jpg"
+    "image": "images/schools/mcmaster.png"
   },
   {
     "id": "sfu",
@@ -2473,7 +2473,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/sfu.jpg"
+    "image": "images/schools/sfu.png"
   },
   {
     "id": "polyu",
@@ -2515,7 +2515,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/polyu.jpg"
+    "image": "images/schools/polyu.png"
   },
   {
     "id": "hkbu",
@@ -2598,7 +2598,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/lingnan.jpg"
+    "image": "images/schools/lingnan.png"
   },
   {
     "id": "eduhk",
@@ -2681,7 +2681,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/snu.jpg"
+    "image": "images/schools/snu.png"
   },
   {
     "id": "kaist",
@@ -2764,7 +2764,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/yonsei.jpg"
+    "image": "images/schools/yonsei.png"
   },
   {
     "id": "korea",
@@ -2971,7 +2971,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/postech.jpg"
+    "image": "images/schools/postech.png"
   },
   {
     "id": "kyunghee",
@@ -3012,7 +3012,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/kyunghee.jpg"
+    "image": "images/schools/kyunghee.png"
   },
   {
     "id": "um",
@@ -3053,7 +3053,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/um.jpg"
+    "image": "images/schools/um.png"
   },
   {
     "id": "ukm",
@@ -3094,7 +3094,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/ukm.jpg"
+    "image": "images/schools/ukm.png"
   },
   {
     "id": "usm",
@@ -3135,7 +3135,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/usm.jpg"
+    "image": "images/schools/usm.png"
   },
   {
     "id": "utm",
@@ -3176,7 +3176,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/utm.jpg"
+    "image": "images/schools/utm.png"
   },
   {
     "id": "upm",
@@ -3217,7 +3217,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/upm.jpg"
+    "image": "images/schools/upm.png"
   },
   {
     "id": "tokyo",
@@ -3588,7 +3588,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/leiden.jpg"
+    "image": "images/schools/leiden.png"
   },
   {
     "id": "uva",
@@ -3670,7 +3670,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/kuleuven.jpg"
+    "image": "images/schools/kuleuven.png"
   },
   {
     "id": "polimi",
@@ -3712,7 +3712,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/polimi.jpg"
+    "image": "images/schools/polimi.png"
   },
   {
     "id": "tuwien",
@@ -3753,7 +3753,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/tuwien.jpg"
+    "image": "images/schools/tuwien.png"
   },
   {
     "id": "parissaclay",
@@ -3837,7 +3837,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/sorbonne.jpg"
+    "image": "images/schools/sorbonne.png"
   },
   {
     "id": "copenhagen",
@@ -3878,7 +3878,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/copenhagen.jpg"
+    "image": "images/schools/copenhagen.png"
   },
   {
     "id": "kth",
@@ -3919,7 +3919,7 @@
       "缴纳申请费",
       "等待录取结果"
     ],
-    "image": "images/schools/kth.jpg"
+    "image": "images/schools/kth.png"
   },
   {
     "id": "aalto",
