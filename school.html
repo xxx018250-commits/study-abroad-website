@@ -9,11 +9,41 @@
 <body>
   <header id="nav"></header>
   <main class="container">
-    <h1>学校详情</h1>
-    <p>待实现</p>
+    <div id="detail"></div>
   </main>
   <footer id="footer"></footer>
   <script src="js/common.js"></script>
-  <script>Nav.render("schools"); Nav.footer();</script>
+  <script src="js/data-loader.js"></script>
+  <script>
+    Nav.render("schools"); Nav.footer();
+    async function init() {
+      const id = new URLSearchParams(location.search).get("id");
+      const s = await Loader.schoolById(id);
+      if (!s) { document.getElementById("detail").innerHTML = `<p>未找到该学校 <a href="schools.html">返回学校库</a></p>`; return; }
+      const countryNames = { uk:"英国", us:"美国", au:"澳大利亚", ca:"加拿大", hk:"香港", sg:"新加坡", eu:"欧洲" };
+      const row = (label, v) => `<tr><td>${label}</td><td>${v ?? '<span class="muted">整理中</span>'}</td></tr>`;
+      document.title = `${s.nameZh} · 留学自测`;
+      document.getElementById("detail").innerHTML = `
+        <h1>${s.nameZh} <small>${s.name}</small></h1>
+        <img loading="lazy" src="${s.image}" alt="${s.nameZh}" onerror="this.style.display='none'">
+        <div class="card">
+          <table class="kv">
+            ${row("国家/城市", `${countryNames[s.country]} · ${s.city}`)}
+            ${row("QS 排名", s.worldRank)}
+            ${row("学费/年", s.tuitionPerYear ? `${s.tuitionPerYear} 万元` : null)}
+            ${row("生活费/年", s.livingPerYear ? `${s.livingPerYear} 万元` : null)}
+            ${row("年均总花费", s.totalCostAnnual ? `${s.totalCostAnnual} 万元` : null)}
+            ${row("GPA 门槛", s.gpaGate ? `${s.gpaGate} (4.0 制)` : null)}
+            ${row("雅思要求", s.ieltsRequirement)}
+            ${row("热门专业", s.hotMajors?.join("、"))}
+          </table>
+          <a class="btn" href="${s.applyUrl}" target="_blank" rel="noopener">进入官方申请页面</a>
+        </div>
+        <div class="card"><h2>申请材料</h2><ul>${(s.materials||[]).map(m=>`<li>${m}</li>`).join("") || '<li class="muted">整理中</li>'}</ul></div>
+        <div class="card"><h2>申请步骤</h2><ol>${(s.steps||[]).map((m,i)=>`<li>${i+1}. ${m}</li>`).join("") || '<li class="muted">整理中</li>'}</ol></div>
+        <a href="schools.html" class="btn secondary">返回学校库</a>`;
+    }
+    init();
+  </script>
 </body>
 </html>
