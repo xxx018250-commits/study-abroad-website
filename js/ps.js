@@ -39,11 +39,11 @@ function fillVars(s, input) {
 function renderPS() {
   const key = document.getElementById("template").value;
   const input = {
-    major: document.getElementById("major").value,
-    gpa: document.getElementById("gpa").value,
-    school: document.getElementById("school").value,
-    career: document.getElementById("career").value,
-    activity: document.getElementById("activity").value,
+    major: document.getElementById("major").value.trim(),
+    gpa: document.getElementById("gpa").value.trim(),
+    school: document.getElementById("school").value.trim(),
+    career: document.getElementById("career").value.trim(),
+    activity: document.getElementById("activity").value.trim(),
   };
   if (!key || !input.major || !input.gpa) { alert("请填写专业方向、本科专业与 GPA"); return; }
   const tp = window._templates[key];
