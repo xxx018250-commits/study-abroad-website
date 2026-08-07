@@ -18,6 +18,12 @@ for (const s of schools) {
 }
 const majors = load("majors.json");
 if (!Array.isArray(majors["计算机科学与技术"])) errors.push("majors.json: 至少需含 计算机科学与技术 大类");
+const majorWords = new Set(Object.values(majors).flat());
+for (const s of schools) {
+  for (const w of (s.hotMajors || [])) {
+    if (!majorWords.has(w)) errors.push(`${s.id}: hotMajors 用词 "${w}" 未被 majors.json 覆盖`);
+  }
+}
 const ps = load("ps-templates.json");
 if (!Array.isArray(ps.sections) || ps.sections.length !== 6) errors.push("ps-templates.json: sections 需 6 段");
 const ielts = load("ielts-resources.json");

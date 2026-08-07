@@ -121,7 +121,7 @@ python -m http.server 8000
    node tests/validate-data.js
    ```
 
-   输出 `数据校验通过: N 所学校` 即表示格式正确；该校验会检查必填字段、`country` 取值、`gpaGate`/`totalCostAnnual` 范围、`purposeFit` 四维完整性等。
+   输出 `数据校验通过: N 所学校` 即表示格式正确；该校验会检查必填字段、`country` 取值、`gpaGate`/`totalCostAnnual` 范围、`purposeFit` 四维完整性，以及 **`hotMajors` 与 `majors.json` 方向值的精确匹配**（每所学校 `hotMajors` 中的每个专业名都必须出现在 `majors.json` 某个大类的方向值中）等。
 
 ## 免责声明
 
