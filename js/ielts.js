@@ -26,8 +26,14 @@ async function generatePlan() {
   const scores = { listening: g("p-l"), reading: g("p-r"), writing: g("p-w"), speaking: g("p-s") };
   const target = { listening: g("t-l"), reading: g("t-r"), writing: g("t-w"), speaking: g("t-s") };
   if (Object.values(scores).some(isNaN) || Object.values(target).some(isNaN)) { alert("请填写四个小分与目标分"); return; }
+  if (Object.values(scores).some(v => v < 0 || v > 9) || Object.values(target).some(v => v < 0 || v > 9)) { alert("小分需在 0-9 之间"); return; }
   const d = await Loader.loadJSON("data/ielts-resources.json");
   const plan = IeltsPlan.buildWeeklyPlan(scores, target, d);
+  if (plan.length === 0) {
+    document.getElementById("planResult").innerHTML = `<h2>全部单项已达目标，无需计划</h2>`;
+    store.set("ielts:plan", document.getElementById("planResult").innerHTML);
+    return;
+  }
   const skillNames = { listening:"听力", reading:"阅读", writing:"写作", speaking:"口语" };
   document.getElementById("planResult").innerHTML = `<h2>你的 ${plan.length} 周备考计划</h2>` +
     plan.map(p => `<div class="card"><h3>第 ${p.week} 周 · 重点：${skillNames[p.focus]}</h3><ul>${p.tasks.map(t=>`<li>${t}</li>`).join("")}</ul></div>`).join("") +

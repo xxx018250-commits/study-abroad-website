@@ -46,7 +46,9 @@
         </a>`).join("") || `<p>没有匹配的学校</p>`;
     }
     document.getElementById("search").addEventListener("input", apply);
-    init();
+    init().catch(() => {
+      document.getElementById("list").innerHTML = `<p class="muted">数据加载失败，请刷新重试。</p>`;
+    });
   </script>
 </body>
 </html>

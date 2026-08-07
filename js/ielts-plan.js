@@ -22,12 +22,13 @@ function pickTasks(resources, skill, nBooks, nVideos) {
   ];
 }
 function buildWeeklyPlan(scores, target, resources) {
-  const gaps = computeGaps(scores, target);
+  const gaps = computeGaps(scores, target).filter(g => g.gap > 0);
+  if (gaps.length === 0) return [];
   const weeks = planWeeks(gaps);
-  const order = [gaps[0].skill, gaps[1].skill, gaps[2].skill, gaps[3].skill];
+  const order = gaps.map(g => g.skill);
   const plan = [];
   for (let w = 0; w < weeks; w++) {
-    const focus = order[Math.min(Math.floor(w / 2), 3)]; // 每 2 周轮换，按差距优先排序
+    const focus = order[Math.min(Math.floor(w / 2), order.length - 1)]; // 每 2 周轮换，按差距优先排序（仅未达标单项）
     const tasks = pickTasks(resources, focus, 2, 2);
     tasks.push(`每日 30 分钟 ${focus} 专项训练（真题精听/限时阅读/范文仿写/口语录音自评）`);
     plan.push({ week: w + 1, focus, tasks });

@@ -43,7 +43,9 @@
         <div class="card"><h2>申请步骤</h2><ol>${(s.steps||[]).map(m=>`<li>${m}</li>`).join("") || '<li class="muted">整理中</li>'}</ol></div>
         <a href="schools.html" class="btn secondary">返回学校库</a>`;
     }
-    init();
+    init().catch(() => {
+      document.getElementById("detail").innerHTML = `<p class="muted">数据加载失败，请刷新重试。</p>`;
+    });
   </script>
 </body>
 </html>
