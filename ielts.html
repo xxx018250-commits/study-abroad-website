@@ -5,15 +5,62 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>留学自测 · 雅思备考</title>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .ielts-tip { color:var(--muted); font-size:14px; margin:6px 0 18px; }
+    .card h3 { font-size:18px; color:var(--primary); margin-bottom:6px; }
+    .ielts-section { margin:34px 0 6px; }
+    .ielts-section h2 { font-size:20px; color:var(--primary); margin-bottom:4px; }
+    .ielts-section .sub { color:var(--muted); font-size:13px; margin-bottom:14px; }
+    #books, #bloggers, #paths { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; margin-bottom:8px; }
+    #books .card, #bloggers .card, #paths .card { margin-bottom:0; }
+    #videos h3 { font-size:16px; color:var(--primary); margin:18px 0 6px; }
+    #videos p { font-size:15px; margin:6px 0; }
+    #videos a { color:var(--primary); text-decoration:none; }
+    #videos a:hover { text-decoration:underline; }
+    #plan { color:var(--muted); font-size:15px; }
+    @media (max-width:768px){ #books, #bloggers, #paths { grid-template-columns:1fr; } }
+  </style>
 </head>
 <body>
   <header id="nav"></header>
   <main class="container">
     <h1>雅思备考</h1>
-    <p>待实现</p>
+    <p class="ielts-tip">这里汇总了真实可用的雅思备考资源：推荐书籍、B 站宝藏 UP 主、听说读写视频与分档备考路径，均来自公开渠道，供自学参考。</p>
+
+    <section>
+      <div class="ielts-section"><h2>推荐书籍</h2><p class="sub">市面经典雅思备考书，按技能与难度标注</p></div>
+      <div id="books"></div>
+    </section>
+
+    <section>
+      <div class="ielts-section"><h2>B 站宝藏 UP 主</h2><p class="sub">点击「去 B 站关注」直达主页</p></div>
+      <div id="bloggers"></div>
+    </section>
+
+    <section>
+      <div class="ielts-section"><h2>视频资源</h2><p class="sub">听力 / 阅读 / 写作 / 口语，按技能分组</p></div>
+      <div id="videos"></div>
+    </section>
+
+    <section>
+      <div class="ielts-section"><h2>分档备考路径</h2><p class="sub">按目标分数（5.5 / 6 / 6.5 / 7+）选择对应策略</p></div>
+      <div id="paths"></div>
+    </section>
+
+    <section>
+      <div class="ielts-section"><h2>个性化周计划</h2></div>
+      <div id="plan" class="card">个性化每周备考计划即将上线，敬请期待。</div>
+    </section>
   </main>
   <footer id="footer"></footer>
   <script src="js/common.js"></script>
-  <script>Nav.render("ielts"); Nav.footer();</script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/ielts.js"></script>
+  <script>
+    Nav.render("ielts"); Nav.footer();
+    renderResources().catch(e => {
+      document.getElementById("books").innerHTML = `<p class="muted">资源加载失败：${e.message}</p>`;
+    });
+  </script>
 </body>
 </html>

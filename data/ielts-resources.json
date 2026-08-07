@@ -1,44 +1,53 @@
 {
   "books": [
-    { "name": "剑桥雅思真题集 (Cambridge IELTS)", "author": "剑桥大学考试委员会", "skill": "全科", "level": "入门-冲刺", "desc": "雅思官方唯一真题集，收录历年完整套题与听力音频，考前必刷的黄金资料。" },
-    { "name": "雅思王听力真题语料库", "author": "王陆", "skill": "听力", "level": "基础-提高", "desc": "按场景与题型分类的高频语料库，配合听写训练可显著提升听力反应速度与拼写准确率。" },
-    { "name": "顾家北手把手教你雅思写作", "author": "顾家北", "skill": "写作", "level": "6.0-7.0", "desc": "系统讲解雅思写作逻辑结构与句式升级，提供高分范文与翻译练习，适合中国考生。" },
-    { "name": "慎小嶷十天突破雅思口语", "author": "慎小嶷", "skill": "口语", "level": "基础-提高", "desc": "口语话题分类整理与高分表达积累，配合「十天」学习计划，适合短期突破。" },
-    { "name": "雅思阅读真经总纲", "author": "刘洪波", "skill": "阅读", "level": "提高", "desc": "总结阅读题型技巧与考点词体系，配套《阅读真经 5》精读训练效果更佳。" }
+    { "name": "剑桥雅思真题集 (Cambridge IELTS 4-19)", "author": "剑桥大学考试委员会", "skill": "general", "level": "冲刺", "desc": "雅思官方唯一完整真题集，收录历年全套试题与听力音频，是考前模拟与刷题的最权威素材。" },
+    { "name": "雅思王听力真题语料库", "author": "王陆", "skill": "listening", "level": "入门", "desc": "按场景与题型分类的高频听力语料，配合听写训练可显著提升反应速度与拼写准确率，听力备考人手一本。" },
+    { "name": "雅思阅读真经总纲", "author": "刘洪波", "skill": "reading", "level": "进阶", "desc": "系统总结阅读题型技巧与考点词体系，配套《雅思阅读真经 5》精读训练效果更佳，适合方法提升阶段。" },
+    { "name": "雅思阅读真经 5", "author": "刘洪波", "skill": "reading", "level": "进阶", "desc": "与《真经总纲》配套的实战题册，按题型与话题分类训练，帮助把做题方法转化为稳定得分。" },
+    { "name": "手把手教你雅思写作", "author": "顾家北", "skill": "writing", "level": "进阶", "desc": "系统讲解写作逻辑结构、句式升级与翻译练习，提供大量高分范文，是公认的写作入门与提升经典。" },
+    { "name": "手把手教你雅思词伙", "author": "顾家北", "skill": "writing", "level": "进阶", "desc": "按话题整理地道词伙搭配，解决「有观点说不出」与表达不自然的问题，写作与口语可共用。" },
+    { "name": "十天突破雅思口语", "author": "慎小嶷", "skill": "speaking", "level": "入门", "desc": "口语话题分类整理与高分表达积累，配合「十天」学习计划，适合口语短期入门与突破。" },
+    { "name": "十天突破雅思写作", "author": "慎小嶷", "skill": "writing", "level": "进阶", "desc": "以通俗方式讲解写作思路与万能句式，配套剑雅范文精析，适合需要快速建立写作框架的考生。" },
+    { "name": "雅思词汇词根+联想记忆法", "author": "俞敏洪", "skill": "general", "level": "入门", "desc": "新东方经典「绿宝书」，用词根词缀与联想记忆覆盖雅思核心词汇，是打基础阶段的词汇首选。" },
+    { "name": "剑桥雅思语法精讲精练", "author": "Pauline Cullen / Diana Hopkins", "skill": "general", "level": "入门", "desc": "剑桥官方语法教材中文引进版，将语法点与雅思题型结合训练，适合夯实写作与口语语法基础。" }
   ],
   "bloggers": [
-    { "name": "烤鸭TV", "uid": "491240131", "skills": ["写作", "阅读", "全科"], "url": "https://space.bilibili.com/491240131", "desc": "老牌雅思教学 UP 主，写作阅读方法体系完整，讲解通俗。" },
-    { "name": "英语兔", "uid": "483162496", "skills": ["语法", "口语", "发音"], "url": "https://space.bilibili.com/483162496", "desc": "千万粉丝级英语科普 UP 主，音标与语法课程全网爆款，适合夯实雅思底层语言能力。" },
-    { "name": "雅思写作杜仕明", "uid": "1656775038", "skills": ["写作"], "url": "https://space.bilibili.com/1656775038", "desc": "专注雅思写作技巧与范文解析，短平快解决写作思路与长难句问题。" },
-    { "name": "雅思Will老师", "uid": "432242560", "skills": ["听力", "真题"], "url": "https://space.bilibili.com/432242560", "desc": "持续更新雅思听力考试真题讲解与答案，适合考前冲刺刷题。" }
+    { "name": "雅思哥IELTSBRO", "uid": "351670004", "skills": ["general"], "url": "https://space.bilibili.com/351670004", "desc": "雅思官方合作账号，持续更新考试资讯、口语题库与备考干货，考情动态必备。" },
+    { "name": "烤鸭TV", "uid": "491240131", "skills": ["reading", "writing", "general"], "url": "https://space.bilibili.com/491240131", "desc": "老牌雅思教学 UP 主，阅读写作方法体系完整、讲解通俗，也出品听力口语等系统课程。" },
+    { "name": "英语兔", "uid": "483162496", "skills": ["general"], "url": "https://space.bilibili.com/483162496", "desc": "千万粉丝级英语科普 UP 主，音标、语法、发音课程全网爆款，适合夯实雅思底层语言能力。" },
+    { "name": "天狗吃月亮128", "uid": "27888601", "skills": ["listening"], "url": "https://space.bilibili.com/27888601", "desc": "雅思听力口碑 UP 主，模考带练与解题思路清晰，裸考总分 7.5、听力 9 分的实战经验丰富。" },
+    { "name": "Charlie有好好学习", "uid": "473413114", "skills": ["general"], "url": "https://space.bilibili.com/473413114", "desc": "雅思全科备考 UP 主，从备考规划到分科技巧一应俱全，适合自学烤鸭系统跟学。" },
+    { "name": "雅思写作杜仕明", "uid": "1656775038", "skills": ["writing"], "url": "https://space.bilibili.com/1656775038", "desc": "专注雅思写作技巧与范文解析，短平快解决写作思路、句式与长难句问题。" },
+    { "name": "雅思Will老师", "uid": "432242560", "skills": ["listening"], "url": "https://space.bilibili.com/432242560", "desc": "持续更新雅思听力考试真题讲解与答案，适合考前冲刺刷题与复盘。" },
+    { "name": "雅思口语Simon", "uid": "495188543", "skills": ["speaking"], "url": "https://space.bilibili.com/495188543", "desc": "高校雅思教师，专注口语 Part1-3 高分示范与素材串讲，帮助开口流畅表达。" }
   ],
   "videos": {
     "listening": [
-      { "title": "【雅思听力】《剑雅真题 1-19》听力+音频合集（共64集）磨耳朵素材", "url": "https://www.bilibili.com/video/BV1RLNJzrE4e", "level": "全级别" },
-      { "title": "【B站最全IELTS合集】历年剑桥雅思A类听力真题 原文＆英文字幕", "url": "https://www.bilibili.com/video/BV1To4y1T7dT", "level": "全级别" },
-      { "title": "【剑雅听力合集】剑桥雅思4-18听力真题 60集 原文+中英字幕+PDF", "url": "https://www.bilibili.com/video/BV1CHaiejEau", "level": "全级别" },
-      { "title": "雅思听力练习——Part1（含答案＋听力原文）", "url": "https://www.bilibili.com/video/BV1AD4y157jk", "level": "基础" },
+      { "title": "【雅思听力】《剑雅真题 1-19》听力+音频合集（共64集）磨耳朵素材", "url": "https://www.bilibili.com/video/BV1RLNJzrE4e", "level": "进阶" },
+      { "title": "【B站最全IELTS合集】历年剑桥雅思A类听力真题 原文＆英文字幕", "url": "https://www.bilibili.com/video/BV1To4y1T7dT", "level": "进阶" },
+      { "title": "【剑雅听力合集】剑桥雅思4-18听力真题 60集 原文+中英字幕+PDF", "url": "https://www.bilibili.com/video/BV1CHaiejEau", "level": "进阶" },
+      { "title": "雅思听力练习——Part1（含答案＋听力原文）", "url": "https://www.bilibili.com/video/BV1AD4y157jk", "level": "入门" },
       { "title": "2026.8.3 雅思听力考试真题（含答案）", "url": "https://www.bilibili.com/video/BV1x4MR6QE34", "level": "冲刺" }
     ],
     "reading": [
-      { "title": "【雅思阅读】2025年雅思考试阅读真题合集（含答案）", "url": "https://www.bilibili.com/video/BV1n6JJzxEsa", "level": "全级别" },
-      { "title": "【雅思阅读】2026年雅思考试阅读真题合集（含答案）", "url": "https://www.bilibili.com/video/BV1hdAAzpEJn", "level": "全级别" },
-      { "title": "雅思阅读平行阅读法 实录基本功 段句词题型技巧5种", "url": "https://www.bilibili.com/video/BV1bG41137Zn", "level": "提高" },
-      { "title": "雅思阅读沉浸式带练！冲8必看 全套做题方法", "url": "https://www.bilibili.com/video/BV1LWEkzkEL7", "level": "提高" },
+      { "title": "【雅思阅读】2025年雅思考试阅读真题合集（含答案）", "url": "https://www.bilibili.com/video/BV1n6JJzxEsa", "level": "进阶" },
+      { "title": "【雅思阅读】2026年雅思考试阅读真题合集（含答案）", "url": "https://www.bilibili.com/video/BV1hdAAzpEJn", "level": "进阶" },
+      { "title": "雅思阅读平行阅读法 实录基本功 段句词题型技巧5种", "url": "https://www.bilibili.com/video/BV1bG41137Zn", "level": "进阶" },
+      { "title": "雅思阅读沉浸式带练！冲8必看 全套做题方法", "url": "https://www.bilibili.com/video/BV1LWEkzkEL7", "level": "冲刺" },
       { "title": "7月26日雅思考试阅读真题讲解", "url": "https://www.bilibili.com/video/BV1Pi8bzjEeq", "level": "冲刺" }
     ],
     "writing": [
-      { "title": "【14节课完结】8小时雅思写作全套课程 从0到1手把手", "url": "https://www.bilibili.com/video/BV1gtV8zXEvT", "level": "全级别" },
-      { "title": "【雅思写作】如何最大化利用顾家北手把手教你雅思写作", "url": "https://www.bilibili.com/video/BV1e4411B7N9", "level": "全级别" },
-      { "title": "雅思大作文万能模板｜如何用一个模板让所有作文都7.5+", "url": "https://www.bilibili.com/video/BV1J24y1A7rU", "level": "提高" },
-      { "title": "【雅思总分9斯坦福学长】7节课突破雅思小作文7分", "url": "https://www.bilibili.com/video/BV1D44y1a72W", "level": "提高" },
-      { "title": "雅思写作模板4.0｜6个句子搞定写作7.5", "url": "https://www.bilibili.com/video/BV16y411e7eB", "level": "提高" }
+      { "title": "【14节课完结】8小时雅思写作全套课程 从0到1手把手", "url": "https://www.bilibili.com/video/BV1gtV8zXEvT", "level": "入门" },
+      { "title": "【雅思写作】如何最大化利用顾家北手把手教你雅思写作", "url": "https://www.bilibili.com/video/BV1e4411B7N9", "level": "进阶" },
+      { "title": "雅思大作文万能模板｜如何用一个模板让所有作文都7.5+", "url": "https://www.bilibili.com/video/BV1J24y1A7rU", "level": "进阶" },
+      { "title": "【雅思总分9斯坦福学长】7节课突破雅思小作文7分", "url": "https://www.bilibili.com/video/BV1D44y1a72W", "level": "进阶" },
+      { "title": "雅思写作模板4.0｜6个句子搞定写作7.5", "url": "https://www.bilibili.com/video/BV16y411e7eB", "level": "进阶" }
     ],
     "speaking": [
-      { "title": "【雅思口语】2026年5-8月最新口语题库+回答素材（共99集）", "url": "https://www.bilibili.com/video/BV12dzNBoEt1", "level": "全级别" },
-      { "title": "【雅思口语】2026年5-8月最新题库+高分回答素材（人声带读版）", "url": "https://www.bilibili.com/video/BV1Mi5s6dEfg", "level": "全级别" },
-      { "title": "口语换题季不慌！雅思口语题库23个高频话题语料积累", "url": "https://www.bilibili.com/video/BV1Lq9DBBEvt", "level": "全级别" },
-      { "title": "一口气串完雅思口语5-8月58道Part2范文", "url": "https://www.bilibili.com/video/BV1XANn6bEfN", "level": "提高" }
+      { "title": "【雅思口语】2026年5-8月最新口语题库+回答素材（共99集）", "url": "https://www.bilibili.com/video/BV12dzNBoEt1", "level": "入门" },
+      { "title": "【雅思口语】2026年5-8月最新题库+高分回答素材（人声带读版）", "url": "https://www.bilibili.com/video/BV1Mi5s6dEfg", "level": "入门" },
+      { "title": "口语换题季不慌！雅思口语题库23个高频话题语料积累", "url": "https://www.bilibili.com/video/BV1Lq9DBBEvt", "level": "进阶" },
+      { "title": "一口气串完雅思口语5-8月58道Part2范文", "url": "https://www.bilibili.com/video/BV1XANn6bEfN", "level": "进阶" }
     ]
   },
   "paths": {
