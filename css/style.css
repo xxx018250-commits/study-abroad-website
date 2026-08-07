@@ -41,3 +41,9 @@ footer { border-top:1px solid var(--border); padding:20px 0; margin-top:40px; co
 .kv td:first-child { color:var(--muted); width:110px; white-space:nowrap; }
 h1 small { font-size:16px; font-weight:400; color:var(--muted); }
 #detail img { width:100%; max-height:300px; object-fit:cover; border-radius:var(--radius); margin-bottom:16px; background:var(--border); }
+
+/* 通用流程页：卡片内排版 */
+.card h2 { font-size:18px; color:var(--primary); margin-bottom:10px; }
+.card p { font-size:15px; margin:6px 0; }
+.card ul, .card ol { margin:6px 0 8px 22px; }
+.card li { font-size:15px; margin:4px 0; }
