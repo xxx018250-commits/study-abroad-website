@@ -1,12 +1,12 @@
 {
-  "计算机科学与技术": ["计算机科学 (Computer Science)", "软件工程 (Software Engineering)", "人工智能 (Artificial Intelligence)", "数据科学 (Data Science)"],
-  "电子信息工程": ["电子工程 (Electronic Engineering)", "通信工程 (Communications Engineering)", "集成电路 (Integrated Circuits)"],
-  "机械工程": ["机械工程 (Mechanical Engineering)", "机器人学 (Robotics)", "航空航天工程 (Aerospace Engineering)"],
-  "经济学": ["经济学 (Economics)", "发展经济学 (Development Economics)", "计量经济学 (Econometrics)"],
-  "金融学": ["金融学 (Finance)", "金融工程 (Financial Engineering)", "会计与金融 (Accounting and Finance)"],
-  "会计学": ["会计学 (Accounting)", "会计与金融 (Accounting and Finance)", "专业会计 (Professional Accounting)"],
-  "法学": ["法学 (Law)", "国际法 (International Law)", "知识产权法 (Intellectual Property Law)"],
-  "英语": ["英语语言学 (English Linguistics)", "翻译与口译 (Translation and Interpreting)", "对外英语教学 (TESOL)", "比较文学 (Comparative Literature)"],
-  "汉语言文学": ["中国研究 (Chinese Studies)", "汉学 (Sinology)", "对外汉语教学 (TCSOL)", "比较文学 (Comparative Literature)"],
-  "临床医学": ["临床医学 (Clinical Medicine)", "公共卫生 (Public Health)", "医学研究 (Medical Research)"]
+  "计算机科学与技术": ["计算机科学", "软件工程", "人工智能", "数据科学"],
+  "电子信息工程": ["电子工程", "电子电气工程", "通信工程", "集成电路"],
+  "机械工程": ["机械工程", "机器人学", "航空航天工程"],
+  "经济学": ["经济学", "发展经济学", "计量经济学", "经济与金融"],
+  "金融学": ["金融学", "金融工程", "会计与金融", "经济与金融"],
+  "会计学": ["会计学", "会计与金融", "专业会计"],
+  "法学": ["法学", "国际法", "知识产权法"],
+  "英语": ["英语语言学", "翻译与口译", "对外英语教学", "比较文学"],
+  "汉语言文学": ["中国研究", "汉学", "对外汉语教学", "比较文学"],
+  "临床医学": ["临床医学", "公共卫生", "医学研究"]
 }
