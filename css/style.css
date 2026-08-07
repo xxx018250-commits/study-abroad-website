@@ -47,3 +47,28 @@ h1 small { font-size:16px; font-weight:400; color:var(--muted); }
 .card p { font-size:15px; margin:6px 0; }
 .card ul, .card ol { margin:6px 0 8px 22px; }
 .card li { font-size:15px; margin:4px 0; }
+
+/* 响应式网格（通用） */
+.grid-2, .grid-3 { display:grid; gap:16px; }
+.grid-2 { grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); }
+.grid-3 { grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); }
+@media (max-width:768px){ .grid-2, .grid-3 { grid-template-columns:1fr; } }
+
+/* 首页：hero + banner + 入口卡片 */
+.hero { text-align:center; padding:38px 0 6px; }
+.hero h1 { font-size:34px; color:var(--primary); }
+.tagline { color:var(--muted); font-size:16px; margin-top:8px; }
+.banner { width:100%; height:auto; display:block; border-radius:var(--radius);
+          border:1px solid var(--border); margin:20px 0 4px; background:var(--border); }
+.entries { margin:26px 0 8px; }
+.entry-card { display:flex; flex-direction:column; margin-bottom:0; }
+.entry-icon { font-size:30px; line-height:1; margin-bottom:10px; }
+.entry-card h3 { font-size:18px; color:var(--primary); margin-bottom:6px; }
+.entry-card p { font-size:14px; color:var(--text); margin-bottom:14px; flex:1; }
+.entry-links { display:flex; gap:10px; flex-wrap:wrap; }
+.count { text-align:center; font-size:14px; margin:20px 0 6px; }
+@media (max-width:768px){
+  .hero { padding-top:24px; }
+  .hero h1 { font-size:28px; }
+  .tagline { font-size:15px; }
+}

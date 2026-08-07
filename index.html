@@ -3,17 +3,68 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>留学自测 · 首页</title>
+  <title>留学自测 · 面向中国大陆本科生的留学自测与申请指南</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header id="nav"></header>
   <main class="container">
-    <h1>留学自测</h1>
-    <p>待实现</p>
+    <section class="hero">
+      <h1>留学自测</h1>
+      <p class="tagline">面向中国大陆本科生的留学自测与申请指南</p>
+    </section>
+
+    <img class="banner" src="images/banner/banner-home.svg" alt="留学自测 · 从选校、申请到雅思备考的一站式指南" loading="lazy">
+
+    <section class="entries">
+      <div class="grid grid-3">
+        <div class="card entry-card">
+          <div class="entry-icon">🧭</div>
+          <h3>自测推荐</h3>
+          <p>填写 4 步问卷，按 GPA、预算与留学目的，自动推荐冲刺、匹配、保底三档院校。</p>
+          <a class="btn" href="quiz.html">开始自测</a>
+        </div>
+        <div class="card entry-card">
+          <div class="entry-icon">🏫</div>
+          <h3>学校库</h3>
+          <p>按国家筛选主流院校，速览 QS 排名、年均花费与雅思要求，一键直达官方申请页。</p>
+          <a class="btn" href="schools.html">浏览学校</a>
+        </div>
+        <div class="card entry-card">
+          <div class="entry-icon">🗺️</div>
+          <h3>申请流程</h3>
+          <p>从申请时间线、材料清单到签证行前，一站掌握英港澳美加新欧的通用申请要点。</p>
+          <a class="btn" href="process.html">查看流程</a>
+        </div>
+        <div class="card entry-card">
+          <div class="entry-icon">✍️</div>
+          <h3>CV 与文书</h3>
+          <p>在线填写信息，一键生成可编辑的 CV 与个人陈述，并导出 PDF 提交申请。</p>
+          <div class="entry-links">
+            <a class="btn" href="cv.html">生成 CV</a>
+            <a class="btn secondary" href="ps.html">生成文书</a>
+          </div>
+        </div>
+        <div class="card entry-card">
+          <div class="entry-icon">🎧</div>
+          <h3>雅思备考</h3>
+          <p>经典书籍、B 站 UP 主、听说读写视频与分档备考路径，还有个性化周计划。</p>
+          <a class="btn" href="ielts.html">开始备考</a>
+        </div>
+      </div>
+      <p class="count muted">已收录 <span id="schoolCount">加载中…</span> 所主流院校，信息持续更新中。</p>
+    </section>
   </main>
   <footer id="footer"></footer>
   <script src="js/common.js"></script>
-  <script>Nav.render("home"); Nav.footer();</script>
+  <script src="js/data-loader.js"></script>
+  <script>
+    Nav.render("home"); Nav.footer();
+    Loader.allSchools().then(list => {
+      document.getElementById("schoolCount").textContent = list.length;
+    }).catch(() => {
+      document.getElementById("schoolCount").textContent = "—";
+    });
+  </script>
 </body>
 </html>
