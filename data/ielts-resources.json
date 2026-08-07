@@ -1,0 +1,74 @@
+{
+  "books": [
+    { "name": "剑桥雅思真题集 (Cambridge IELTS)", "author": "剑桥大学考试委员会", "skill": "全科", "level": "入门-冲刺", "desc": "雅思官方唯一真题集，收录历年完整套题与听力音频，考前必刷的黄金资料。" },
+    { "name": "雅思王听力真题语料库", "author": "王陆", "skill": "听力", "level": "基础-提高", "desc": "按场景与题型分类的高频语料库，配合听写训练可显著提升听力反应速度与拼写准确率。" },
+    { "name": "顾家北手把手教你雅思写作", "author": "顾家北", "skill": "写作", "level": "6.0-7.0", "desc": "系统讲解雅思写作逻辑结构与句式升级，提供高分范文与翻译练习，适合中国考生。" },
+    { "name": "慎小嶷十天突破雅思口语", "author": "慎小嶷", "skill": "口语", "level": "基础-提高", "desc": "口语话题分类整理与高分表达积累，配合「十天」学习计划，适合短期突破。" },
+    { "name": "雅思阅读真经总纲", "author": "刘洪波", "skill": "阅读", "level": "提高", "desc": "总结阅读题型技巧与考点词体系，配套《阅读真经 5》精读训练效果更佳。" }
+  ],
+  "bloggers": [
+    { "name": "烤鸭TV", "uid": "491240131", "skills": ["写作", "阅读", "全科"], "url": "https://space.bilibili.com/491240131", "desc": "老牌雅思教学 UP 主，写作阅读方法体系完整，讲解通俗。" },
+    { "name": "英语兔", "uid": "483162496", "skills": ["语法", "口语", "发音"], "url": "https://space.bilibili.com/483162496", "desc": "千万粉丝级英语科普 UP 主，音标与语法课程全网爆款，适合夯实雅思底层语言能力。" },
+    { "name": "雅思写作杜仕明", "uid": "1656775038", "skills": ["写作"], "url": "https://space.bilibili.com/1656775038", "desc": "专注雅思写作技巧与范文解析，短平快解决写作思路与长难句问题。" },
+    { "name": "雅思Will老师", "uid": "432242560", "skills": ["听力", "真题"], "url": "https://space.bilibili.com/432242560", "desc": "持续更新雅思听力考试真题讲解与答案，适合考前冲刺刷题。" }
+  ],
+  "videos": {
+    "listening": [
+      { "title": "【雅思听力】《剑雅真题 1-19》听力+音频合集（共64集）磨耳朵素材", "url": "https://www.bilibili.com/video/BV1RLNJzrE4e", "level": "全级别" },
+      { "title": "【B站最全IELTS合集】历年剑桥雅思A类听力真题 原文＆英文字幕", "url": "https://www.bilibili.com/video/BV1To4y1T7dT", "level": "全级别" },
+      { "title": "【剑雅听力合集】剑桥雅思4-18听力真题 60集 原文+中英字幕+PDF", "url": "https://www.bilibili.com/video/BV1CHaiejEau", "level": "全级别" },
+      { "title": "雅思听力练习——Part1（含答案＋听力原文）", "url": "https://www.bilibili.com/video/BV1AD4y157jk", "level": "基础" },
+      { "title": "2026.8.3 雅思听力考试真题（含答案）", "url": "https://www.bilibili.com/video/BV1x4MR6QE34", "level": "冲刺" }
+    ],
+    "reading": [
+      { "title": "【雅思阅读】2025年雅思考试阅读真题合集（含答案）", "url": "https://www.bilibili.com/video/BV1n6JJzxEsa", "level": "全级别" },
+      { "title": "【雅思阅读】2026年雅思考试阅读真题合集（含答案）", "url": "https://www.bilibili.com/video/BV1hdAAzpEJn", "level": "全级别" },
+      { "title": "雅思阅读平行阅读法 实录基本功 段句词题型技巧5种", "url": "https://www.bilibili.com/video/BV1bG41137Zn", "level": "提高" },
+      { "title": "雅思阅读沉浸式带练！冲8必看 全套做题方法", "url": "https://www.bilibili.com/video/BV1LWEkzkEL7", "level": "提高" },
+      { "title": "7月26日雅思考试阅读真题讲解", "url": "https://www.bilibili.com/video/BV1Pi8bzjEeq", "level": "冲刺" }
+    ],
+    "writing": [
+      { "title": "【14节课完结】8小时雅思写作全套课程 从0到1手把手", "url": "https://www.bilibili.com/video/BV1gtV8zXEvT", "level": "全级别" },
+      { "title": "【雅思写作】如何最大化利用顾家北手把手教你雅思写作", "url": "https://www.bilibili.com/video/BV1e4411B7N9", "level": "全级别" },
+      { "title": "雅思大作文万能模板｜如何用一个模板让所有作文都7.5+", "url": "https://www.bilibili.com/video/BV1J24y1A7rU", "level": "提高" },
+      { "title": "【雅思总分9斯坦福学长】7节课突破雅思小作文7分", "url": "https://www.bilibili.com/video/BV1D44y1a72W", "level": "提高" },
+      { "title": "雅思写作模板4.0｜6个句子搞定写作7.5", "url": "https://www.bilibili.com/video/BV16y411e7eB", "level": "提高" }
+    ],
+    "speaking": [
+      { "title": "【雅思口语】2026年5-8月最新口语题库+回答素材（共99集）", "url": "https://www.bilibili.com/video/BV12dzNBoEt1", "level": "全级别" },
+      { "title": "【雅思口语】2026年5-8月最新题库+高分回答素材（人声带读版）", "url": "https://www.bilibili.com/video/BV1Mi5s6dEfg", "level": "全级别" },
+      { "title": "口语换题季不慌！雅思口语题库23个高频话题语料积累", "url": "https://www.bilibili.com/video/BV1Lq9DBBEvt", "level": "全级别" },
+      { "title": "一口气串完雅思口语5-8月58道Part2范文", "url": "https://www.bilibili.com/video/BV1XANn6bEfN", "level": "提高" }
+    ]
+  },
+  "paths": {
+    "5.5": [
+      "先测薄弱项：完整做 2 套真题，定位听说读写短板，制定每日 3-4 小时备考计划。",
+      "听力以精听为主：每天 1 套听力，错题句反复听写，训练拼写与数字、地名人名抓取。",
+      "口语用当季题库逐题练习，每道 Part2 准备 1-2 分钟录音，回听纠正语速与卡顿。",
+      "阅读先练定位：用《阅读真经总纲》掌握定位词与同义替换，再进入限时套题训练。",
+      "写作先保证结构完整：按四段式框架写作，重点消灭语法错误，积累话题词汇。"
+    ],
+    "6": [
+      "真题二刷：每周 3 套完整模考（含写作与口语录音），分析每道错题背后的题型规律。",
+      "听力精听+泛听结合：精听错题段，泛听剑桥音频磨耳朵，提高长对话反应速度。",
+      "阅读限时训练：每篇 18-20 分钟内完成，训练段落匹配与判断题的快速排除法。",
+      "写作背诵高频话题语料：教育、环境、科技等话题各积累 5 个万能句式与论据。",
+      "口语建立答题框架：Part3 用「观点-解释-举例」三步法展开，避免回答过短。"
+    ],
+    "6.5": [
+      "关注评分细节：写作重点练 Task Response 与连贯性，口语注意流利度与发音清晰度。",
+      "听力攻克地图题与配对题：专项刷《剑雅》中的高难题型，总结方位词与转折信号。",
+      "阅读练习同义替换敏感度：整理真题中的替换词对，考前反复默记高频考点词。",
+      "写作小作文图表描述公式化：掌握趋势、对比、极值三类句型，做到 20 分钟内完成。",
+      "口语准备 Part2 故事库：用 5-8 个万能故事串联高频话题，考前模拟考官问答。"
+    ],
+    "7+": [
+      "全科模考冲刺：考前两周每天一套完整真题，严格按考试时间与节奏执行。",
+      "听力追求满分细节：精听剑雅 16-19 高频段，练习快速拼写与单复数、大小写规范。",
+      "阅读冲高分：练习 T/F/NG 的严谨判断，警惕过度推断，确保定位零失误。",
+      "写作追求语言升级：用复杂句与地道表达替换简单句，对照 Simon 范文打磨逻辑链。",
+      "口语展现交流感：与语伴或 AI 高频对练，训练自然停顿、语气词与进阶词汇的地道使用。"
+    ]
+  }
+}
