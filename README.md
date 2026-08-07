@@ -123,6 +123,18 @@ python -m http.server 8000
 
    输出 `数据校验通过: N 所学校` 即表示格式正确；该校验会检查必填字段、`country` 取值、`gpaGate`/`totalCostAnnual` 范围、`purposeFit` 四维完整性，以及 **`hotMajors` 与 `majors.json` 方向值的精确匹配**（每所学校 `hotMajors` 中的每个专业名都必须出现在 `majors.json` 某个大类的方向值中）等。
 
+## 测试
+
+仓库使用 Node 内置测试（无需安装任何依赖）：
+
+```bash
+node --test tests/recommend.test.js tests/ielts-plan.test.js   # 推荐引擎 + 雅思计划逻辑（10 项）
+node tests/quiz.smoke.js                                       # 自测页交互冒烟测试（24 项断言）
+node tests/check-resources.py                                  # 页面资源完整性检查（8 页）
+```
+
+> 注意：Windows 下 `node --test tests/` 因路径解析差异可能报错，请按上述方式显式列出测试文件。
+
 ## 免责声明
 
 本站所有院校信息（QS 排名、学费与生活费、GPA 门槛、雅思要求、申请材料与步骤等）均为人工整理与估算，可能存在延迟或偏差，**仅供初步参考，不构成任何申请建议**。具体申请要求请务必以各校官网公布的最新信息为准。
