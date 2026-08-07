@@ -40,7 +40,7 @@
           <a class="btn" href="${s.applyUrl}" target="_blank" rel="noopener">进入官方申请页面</a>
         </div>
         <div class="card"><h2>申请材料</h2><ul>${(s.materials||[]).map(m=>`<li>${m}</li>`).join("") || '<li class="muted">整理中</li>'}</ul></div>
-        <div class="card"><h2>申请步骤</h2><ol>${(s.steps||[]).map((m,i)=>`<li>${i+1}. ${m}</li>`).join("") || '<li class="muted">整理中</li>'}</ol></div>
+        <div class="card"><h2>申请步骤</h2><ol>${(s.steps||[]).map(m=>`<li>${m}</li>`).join("") || '<li class="muted">整理中</li>'}</ol></div>
         <a href="schools.html" class="btn secondary">返回学校库</a>`;
     }
     init();
