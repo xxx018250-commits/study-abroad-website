@@ -69,6 +69,34 @@ const Nav = {
     if (el) el.innerHTML = `<div class="container">留学自测 · 信息仅供参考，请以学校官网为准</div>`;
   },
 };
+/* 专业下拉分组：学科门类（大类）→ 其下具体专业 */
+const MajorGroups = [
+  { label: "管理学", majors: ["管理学", "工商管理", "市场营销", "会计学", "人力资源管理", "旅游管理", "信息管理与信息系统", "物流管理"] },
+  { label: "经济学", majors: ["经济学", "金融学"] },
+  { label: "工学", majors: ["工学", "计算机科学与技术", "软件工程", "人工智能", "数据科学与大数据技术", "电子信息工程", "机械工程", "自动化", "通信工程", "信息安全", "网络工程", "智能科学与技术", "能源与动力工程", "土木工程", "材料科学与工程", "环境科学", "生物医学工程", "建筑学"] },
+  { label: "理学", majors: ["理学", "数学与应用数学", "统计学", "物理学", "化学", "生物科学"] },
+  { label: "文学", majors: ["文学", "英语", "汉语言文学", "语言学", "新闻传播学", "广告学", "广播电视学", "戏剧影视文学"] },
+  { label: "法学", majors: ["法学", "政治学与行政学", "社会学"] },
+  { label: "教育学", majors: ["教育学"] },
+  { label: "医学", majors: ["医学", "临床医学", "预防医学", "药学", "护理学", "口腔医学", "中医学"] },
+  { label: "艺术学", majors: ["艺术学", "工业设计", "时装设计", "音乐学", "视觉传达设计", "数字媒体艺术", "电影与传媒艺术"] },
+  { label: "农学", majors: ["农学", "食品科学与工程"] },
+  { label: "历史学", majors: ["历史学", "考古学"] },
+  { label: "哲学", majors: ["哲学"] },
+  { label: "交叉学科", majors: ["交叉学科"] },
+];
+/* 按分组渲染专业下拉 HTML（majorsMap 为 data/majors.json） */
+function renderMajorOptions(majorsMap, placeholderText) {
+  const groupsHtml = MajorGroups.map(g => {
+    const opts = g.majors.filter(k => majorsMap[k])
+      .map(k => `<option value="${k}">${k}${k === g.label ? "（大类）" : ""}</option>`).join("");
+    return opts ? `<optgroup label="${g.label}">${opts}</optgroup>` : "";
+  }).join("");
+  const used = new Set(MajorGroups.flatMap(g => g.majors));
+  const extra = Object.keys(majorsMap).filter(k => !used.has(k));
+  return `<option value="">${placeholderText || "请选择"}</option>` + groupsHtml +
+    (extra.length ? `<optgroup label="其他">${extra.map(k => `<option value="${k}">${k}</option>`).join("")}</optgroup>` : "");
+}
 const store = {
   get(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch { return d; } },
   set(k, v) { localStorage.setItem(k, JSON.stringify(v)); },

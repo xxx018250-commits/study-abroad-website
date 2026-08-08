@@ -6,7 +6,7 @@
 const majorsMap = {};
 const COUNTRY_LABELS = { uk: "英国", us: "美国", au: "澳大利亚", ca: "加拿大", hk: "香港", sg: "新加坡", eu: "欧洲", kr: "韩国", my: "马来西亚", jp: "日本" };
 
-/** 加载 majors.json 填充专业下拉，并恢复 localStorage 中最近一次问卷 */
+/** 加载 majors.json 填充专业下拉（按学科门类分组），并恢复 localStorage 中最近一次问卷 */
 async function init() {
   let m = {};
   try {
@@ -15,9 +15,7 @@ async function init() {
   } catch (e) {
     console.error("专业列表加载失败", e);
   }
-  document.getElementById("major").innerHTML =
-    `<option value="">请选择本科专业</option>` +
-    Object.keys(m).map(k => `<option value="${k}">${k}</option>`).join("");
+  document.getElementById("major").innerHTML = renderMajorOptions(m, "请选择本科专业");
   restoreLastQuiz();
   prefillFromProfile();
 }

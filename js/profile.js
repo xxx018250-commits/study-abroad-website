@@ -1,9 +1,7 @@
 /* 个人档案：填写一次，预填 自测/CV/文书 */
 async function initProfile() {
   const m = await Loader.loadJSON("data/majors.json");
-  document.getElementById("pf-major").innerHTML =
-    `<option value="">请选择</option>` +
-    Object.keys(m).map(k => `<option value="${k}">${k}</option>`).join("");
+  document.getElementById("pf-major").innerHTML = renderMajorOptions(m, "请选择本科专业");
   const p = store.profile.get();
   if (p) fillForm(p);
 }

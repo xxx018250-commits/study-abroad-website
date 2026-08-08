@@ -94,3 +94,37 @@ function prefillFromProfile() {
     document.getElementById("gpa").value = g;
   }
 }
+
+/* 示例按钮：填入张三的示例数据并生成一份"很厉害"的个人陈述 */
+function loadExample() {
+  const set = (id, v) => { const el = document.getElementById(id); if (el) el.value = v; };
+  set("template", "计算机科学");
+  set("major", "计算机科学与技术");
+  set("gpa", "3.9/4.0");
+  set("school", "牛津大学");
+  set("career", "进入全球顶级人工智能实验室，从事大模型与强化学习研究");
+  set("activity", "全国大学生数学建模竞赛国家一等奖（队长）\n字节跳动 AI 实验室实习，参与大模型推理优化\n清华大学人工智能协会会长\n独立完成两篇科研论文（一篇在投 ACL）");
+  renderPS();
+  document.getElementById("psArea").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+/* 翻译成英文：调用 Google 翻译免费接口翻译预览文本；失败提示需要梯子 */
+async function translateToEn() {
+  const el = document.getElementById("psArea");
+  const text = (el.innerText || "").trim();
+  if (!text) { alert("请先生成文书内容，再点击「翻译成英文」"); return; }
+  try {
+    const res = await fetch(
+      "https://translate.googleapis.com/translate_a/single?client=gtx&sl=zh-CN&tl=en&dt=t&q=" + encodeURIComponent(text),
+      { method: "GET" }
+    );
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    const en = data[0].map(x => x[0] || "").join("");
+    el.innerHTML = `<p style="white-space:pre-wrap;line-height:1.6">${esc(en)}</p>`;
+    store.set("ps:draft", { html: el.innerHTML, key: document.getElementById("template").value, input: null });
+    alert("已翻译为英文（可继续手动编辑后导出 PDF）。");
+  } catch (e) {
+    alert("翻译失败：请确认网络可访问 Google 翻译（需要梯子），或手动用英文重写内容。");
+  }
+}
