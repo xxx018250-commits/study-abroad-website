@@ -55,6 +55,12 @@ const sandbox = {
   store: {
     get(k, d) { try { const v = JSON.parse(storage[k]); return v ?? d; } catch { return d; } },
     set(k, v) { storage[k] = JSON.stringify(v); },
+    favs: {
+      all() { return []; }, has() { return false; }, toggle(id) { return true; }, count() { return 0; },
+    },
+    profile: {
+      get() { return null; }, save() {}, clear() {},
+    },
   },
   Loader: {
     loadJSON: async url => JSON.parse(read(url)),
