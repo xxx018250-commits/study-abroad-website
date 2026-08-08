@@ -16,15 +16,20 @@
   <script src="js/data-loader.js"></script>
   <script>
     Nav.render("schools"); Nav.footer();
+    let currentSchool = null;
     async function init() {
       const id = new URLSearchParams(location.search).get("id");
       const s = await Loader.schoolById(id);
       if (!s) { document.getElementById("detail").innerHTML = `<p>未找到该学校 <a href="schools.html">返回学校库</a></p>`; return; }
+      currentSchool = s;
       const countryNames = { uk:"英国", us:"美国", au:"澳大利亚", ca:"加拿大", hk:"香港", sg:"新加坡", eu:"欧洲", kr:"韩国", my:"马来西亚", jp:"日本" };
       const row = (label, v) => `<tr><td>${label}</td><td>${v ?? '<span class="muted">整理中</span>'}</td></tr>`;
       document.title = `${s.nameZh} · 留学自测`;
       document.getElementById("detail").innerHTML = `
-        <h1>${s.nameZh} <small>${s.name}</small></h1>
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+          <h1 style="flex:1">${s.nameZh} <small>${s.name}</small></h1>
+          <button type="button" id="favBtn" class="btn secondary" style="padding:8px 18px" onclick="toggleFav()">${store.favs.has(s.id) ? "★ 已收藏" : "☆ 收藏"}</button>
+        </div>
         <img loading="lazy" src="${s.image}" alt="${s.nameZh}" onerror="this.style.display='none'">
         <div class="card">
           <table class="kv">
@@ -39,9 +44,65 @@
           </table>
           <a class="btn" href="${s.applyUrl}" target="_blank" rel="noopener">进入官方申请页面</a>
         </div>
-        <div class="card"><h2>申请材料</h2><ul>${(s.materials||[]).map(m=>`<li>${m}</li>`).join("") || '<li class="muted">整理中</li>'}</ul></div>
+        <div class="card" id="checklistCard"><h2>申请材料清单 <span class="muted" style="font-size:13px">(逐项准备，自动保存)</span></h2><div id="checklist"></div></div>
         <div class="card"><h2>申请步骤</h2><ol>${(s.steps||[]).map(m=>`<li>${m}</li>`).join("") || '<li class="muted">整理中</li>'}</ol></div>
+        <div class="card" id="careerCard"><h2>热门专业就业速览</h2><div id="careers"></div></div>
         <a href="schools.html" class="btn secondary">返回学校库</a>`;
+      renderChecklist(s);
+      renderCareers(s);
+    }
+    function toggleFav() {
+      if (!currentSchool) return;
+      const added = store.favs.toggle(currentSchool.id);
+      const btn = document.getElementById("favBtn");
+      btn.textContent = added ? "★ 已收藏" : "☆ 收藏";
+    }
+    /* 申请材料 checklist：按学校 materials 生成打勾清单，进度条，localStorage 保存 */
+    function renderChecklist(s) {
+      const items = [...(s.materials || []), "护照（有效期覆盖留学期间）", "存款证明（签证用，存期≥28天）", "体检（肺结核检测，英澳要求）"];
+      const key = "checklist:" + s.id;
+      const state = store.get(key, {});
+      const done = items.map(m => Boolean(state[m])).filter(Boolean).length;
+      const box = document.getElementById("checklist");
+      box.innerHTML = `
+        <div style="margin-bottom:10px">准备进度：<b style="color:var(--primary)">${done}/${items.length}</b>
+          <div style="height:8px;background:var(--border);border-radius:99px;margin-top:6px;overflow:hidden">
+            <div style="height:100%;width:${Math.round(done / items.length * 100)}%;background:var(--primary);transition:width .3s"></div>
+          </div>
+        </div>` +
+        items.map(m => `<label style="display:flex;align-items:center;gap:10px;font-size:15px;padding:7px 0;border-bottom:1px dashed var(--border);cursor:pointer">
+          <input type="checkbox" style="width:auto;accent-color:var(--primary)" ${state[m] ? "checked" : ""} onchange="toggleCheck(${JSON.stringify(m).replace(/"/g, '&quot;')}, this)"> ${m}</label>`).join("");
+    }
+    function toggleCheck(m, cb) {
+      if (!currentSchool) return;
+      const key = "checklist:" + currentSchool.id;
+      const state = store.get(key, {});
+      state[m] = cb.checked;
+      store.set(key, state);
+      renderChecklist(currentSchool);
+    }
+    /* 专业就业速览：从 careers.json 匹配该校热门专业 */
+    async function renderCareers(s) {
+      try {
+        const careers = await Loader.loadJSON("data/careers.json");
+        const matches = (s.hotMajors || []).filter(m => careers[m]);
+        if (!matches.length) {
+          document.getElementById("careers").innerHTML = `<p class="muted">该校专业的就业数据整理中。</p>`;
+          return;
+        }
+        const visaNames = { us:"美国", uk:"英国", au:"澳大利亚", ca:"加拿大", hk:"香港", sg:"新加坡" };
+        document.getElementById("careers").innerHTML = matches.map(m => {
+          const c = careers[m];
+          return `<div style="margin-bottom:12px;padding-bottom:12px;border-bottom:1px dashed var(--border)">
+            <b style="color:var(--primary)">${m}</b>
+            <p style="font-size:14px;margin:4px 0">就业方向：${(c.directions || []).join("、")}</p>
+            <p style="font-size:14px;margin:4px 0">起薪参考：${c.salary || "整理中"}</p>
+            <p style="font-size:13px;color:var(--muted);margin:4px 0">工签政策：${Object.entries(c.workVisa || {}).map(([k,v]) => `${visaNames[k]} ${v}`).join("；") || "整理中"}</p>
+          </div>`;
+        }).join("");
+      } catch (e) {
+        document.getElementById("careers").innerHTML = `<p class="muted">就业数据加载失败。</p>`;
+      }
     }
     init().catch(() => {
       document.getElementById("detail").innerHTML = `<p class="muted">数据加载失败，请刷新重试。</p>`;

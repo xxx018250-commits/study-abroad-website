@@ -75,9 +75,22 @@ function exportPdf() {
 /* 页面加载：初始化模板；恢复草稿；预览区直接编辑时自动保存 */
 window.addEventListener("load", () => {
   init();
+  prefillFromProfile();
   const d = store.get("ps:draft", null);
   const el = document.getElementById("psArea");
   if (!el) return;
   if (d && d.html) el.innerHTML = d.html;
   el.addEventListener("input", () => store.set("ps:draft", { html: el.innerHTML }));
 });
+
+/* 从个人档案预填本科专业与 GPA（仅填充空字段） */
+function prefillFromProfile() {
+  const p = store.profile.get();
+  if (!p) return;
+  if (p.major && !document.getElementById("major").value) document.getElementById("major").value = p.major;
+  if (p.gpa && !document.getElementById("gpa").value) {
+    let g = parseFloat(p.gpa);
+    if (p.gpaScale === "5") g = Math.round(g * 0.8 * 100) / 100;
+    document.getElementById("gpa").value = g;
+  }
+}

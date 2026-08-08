@@ -77,11 +77,28 @@ function clearCV() {
   store.set("cv:draft", { html: "" });
 }
 
-/* 页面加载：恢复草稿；预览区直接编辑时自动保存 */
+/* 页面加载：恢复草稿；预览区直接编辑时自动保存；从个人档案预填表单 */
 window.addEventListener("load", () => {
   const d = store.get("cv:draft", null);
   const el = document.getElementById("cvArea");
   if (!el) return;
   if (d) el.innerHTML = d.html;
   el.addEventListener("input", () => store.set("cv:draft", { html: el.innerHTML }));
+  prefillFromProfile();
 });
+
+/* 从个人档案预填基本信息（仅填充空字段） */
+function prefillFromProfile() {
+  const p = store.profile.get();
+  if (!p) return;
+  const setIfEmpty = (id, v) => {
+    if (v && !document.getElementById(id).value) document.getElementById(id).value = v;
+  };
+  setIfEmpty("name", p.name);
+  setIfEmpty("phone", p.phone);
+  setIfEmpty("email", p.email);
+  if (p.major || p.university) {
+    setIfEmpty("cvBase", `目标：${p.major || "相关专业"} 硕士${p.university ? `（本科：${p.university}）` : ""}`);
+  }
+  setIfEmpty("skills", p.skills);
+}

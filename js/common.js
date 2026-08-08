@@ -8,6 +8,7 @@ const Nav = {
     { id:"cv", href:"cv.html", text:"CV 生成" },
     { id:"ps", href:"ps.html", text:"文书生成" },
     { id:"ielts", href:"ielts.html", text:"雅思备考" },
+    { id:"tools", href:"tools.html", text:"工具" },
   ],
   /* 渲染灵动岛胶囊导航：深蓝胶囊条 + 白色 pills + hover 圆形扩散 + 移动端汉堡菜单 */
   render(activeId) {
@@ -71,4 +72,23 @@ const Nav = {
 const store = {
   get(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch { return d; } },
   set(k, v) { localStorage.setItem(k, JSON.stringify(v)); },
+  /* 收藏学校（favs = 学校 id 数组） */
+  favs: {
+    all() { return store.get("favs", []); },
+    has(id) { return store.favs.all().includes(id); },
+    toggle(id) {
+      const list = store.favs.all();
+      const i = list.indexOf(id);
+      if (i >= 0) list.splice(i, 1); else list.push(id);
+      store.set("favs", list);
+      return i < 0; // true = 已收藏
+    },
+    count() { return store.favs.all().length; },
+  },
+  /* 个人档案（profile 对象） */
+  profile: {
+    get() { return store.get("profile", null); },
+    save(p) { store.set("profile", p); },
+    clear() { localStorage.removeItem("profile"); },
+  },
 };

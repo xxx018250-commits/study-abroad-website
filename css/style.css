@@ -214,6 +214,17 @@ footer { border-top:1px solid var(--border); padding:20px 0; margin-top:40px; co
 .schools-mail { margin:24px 0 8px; padding:16px 18px; background:#f5f7ff; border:1px solid #dbe3ff;
   border-radius:var(--radius); color:var(--text); font-size:15px; text-align:center; }
 .schools-mail a { color:var(--primary); font-weight:600; text-decoration:none; }
+/* 收藏星标 */
+.school-card-wrap { position:relative; }
+.fav-star { position:absolute; top:8px; right:8px; width:34px; height:34px; border-radius:50%;
+  background:rgba(255,255,255,.92); border:1px solid var(--border); color:#9ca3af; font-size:19px;
+  cursor:pointer; line-height:1; display:flex; align-items:center; justify-content:center;
+  transition:all .2s; box-shadow:0 2px 8px rgba(0,0,0,.12); }
+.fav-star:hover { transform:scale(1.12); color:#f59e0b; }
+.fav-star.on { color:#f59e0b; background:#fff8e6; border-color:#fde68a; }
+.fav-bar { display:flex; align-items:center; gap:10px; margin:14px 0; padding:10px 14px;
+  background:#fafbff; border:1px solid var(--border); border-radius:var(--radius); font-size:14px; color:var(--muted); }
+.fav-bar b { color:var(--primary); font-size:16px; }
 #search { margin-bottom:20px; }
 #list { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; margin-bottom:40px; }
 .school-card { display:block; text-decoration:none; color:inherit; padding:0; margin:0; overflow:hidden;

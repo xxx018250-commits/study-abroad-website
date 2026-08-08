@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人档案 · 留学自测</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .pf-tip { color:var(--muted); font-size:14px; margin:6px 0 18px; }
+    .pf-grid { display:grid; grid-template-columns:1fr 1fr; gap:0 24px; }
+    .pf-full { grid-column:1/-1; }
+    .pf-actions { display:flex; gap:12px; margin-top:22px; flex-wrap:wrap; }
+    .pf-hint { font-size:13px; color:var(--muted); margin-top:8px; }
+    @media (max-width:768px){ .pf-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header id="nav"></header>
+  <main class="container">
+    <h1>个人档案</h1>
+    <p class="pf-tip">填写一次，自动预填「自测推荐」「CV 生成」「文书生成」，无需重复输入。所有数据只保存在本地浏览器。</p>
+
+    <div class="card">
+      <div class="pf-grid">
+        <div><label>姓名</label><input id="pf-name" placeholder="张三"></div>
+        <div><label>电话</label><input id="pf-phone" placeholder="+86 138 0000 0000"></div>
+        <div><label>邮箱</label><input id="pf-email" placeholder="you@example.com"></div>
+        <div><label>本科学校</label><input id="pf-university" placeholder="如：XX 大学"></div>
+        <div><label>本科专业</label><select id="pf-major"><option value="">请选择</option></select></div>
+        <div>
+          <label>GPA</label>
+          <div style="display:flex;gap:8px;align-items:center">
+            <input id="pf-gpa" type="number" step="0.01" min="0" placeholder="如 3.6" style="flex:1">
+            <select id="pf-gpaScale" style="width:auto">
+              <option value="4">4.0 制</option>
+              <option value="100">百分制</option>
+              <option value="5">5.0 制</option>
+            </select>
+          </div>
+        </div>
+        <div><label>年度预算（人民币万元/年）</label><input id="pf-budget" type="number" min="0" placeholder="如 40"></div>
+        <div>
+          <label>目标国家（可多选，不选视为不限）</label>
+          <div class="opt" style="display:flex;flex-wrap:wrap;gap:10px">
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="checkbox" value="uk" style="width:auto"> 英国</label>
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="checkbox" value="us" style="width:auto"> 美国</label>
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="checkbox" value="au" style="width:auto"> 澳洲</label>
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="checkbox" value="ca" style="width:auto"> 加拿大</label>
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="checkbox" value="hk" style="width:auto"> 香港</label>
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="checkbox" value="sg" style="width:auto"> 新加坡</label>
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="checkbox" value="kr" style="width:auto"> 韩国</label>
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="checkbox" value="my" style="width:auto"> 马来西亚</label>
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="checkbox" value="jp" style="width:auto"> 日本</label>
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="checkbox" value="eu" style="width:auto"> 欧洲</label>
+          </div>
+        </div>
+        <div>
+          <label>留学目的</label>
+          <div style="display:flex;flex-wrap:wrap;gap:12px">
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="radio" name="pf-purpose" value="employment" style="width:auto"> 就业</label>
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="radio" name="pf-purpose" value="phd" style="width:auto"> 深造</label>
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="radio" name="pf-purpose" value="immigration" style="width:auto"> 移民</label>
+            <label style="display:inline-flex;gap:4px;align-items:center;font-size:14px"><input type="radio" name="pf-purpose" value="experience" style="width:auto"> 体验</label>
+          </div>
+        </div>
+        <div class="pf-full"><label>语言成绩（雅思/托福，选填）</label><input id="pf-lang" placeholder="如：雅思 7.0 (听力7.5 阅读7.0 写作6.5 口语6.5)"></div>
+        <div class="pf-full"><label>技能与证书（CV 用，选填）</label><textarea id="pf-skills" rows="2" placeholder="如：Python、CET-6、全国大学生数学建模竞赛"></textarea></div>
+      </div>
+      <div class="pf-actions">
+        <button class="btn" onclick="saveProfile()">保存档案</button>
+        <button class="btn secondary" onclick="clearProfile()">清空</button>
+        <a class="btn secondary" href="quiz.html">去自测</a>
+        <a class="btn secondary" href="cv.html">去生成 CV</a>
+      </div>
+      <p class="pf-hint" id="pf-status"></p>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <script src="js/common.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/profile.js"></script>
+  <script>Nav.render("tools"); Nav.footer(); initProfile();</script>
+</body>
+</html>

@@ -19,6 +19,33 @@ async function init() {
     `<option value="">请选择本科专业</option>` +
     Object.keys(m).map(k => `<option value="${k}">${k}</option>`).join("");
   restoreLastQuiz();
+  prefillFromProfile();
+}
+
+/* 从个人档案预填（仅填充空字段，不覆盖用户已填内容） */
+function prefillFromProfile() {
+  const p = store.profile.get();
+  if (!p) return;
+  const majorEl = document.getElementById("major");
+  if (!majorEl.value && p.major && majorEl.querySelector(`option[value="${p.major}"]`)) majorEl.value = p.major;
+  if (!document.getElementById("gpa").value && p.gpa) {
+    let g = parseFloat(p.gpa);
+    if (p.gpaScale === "5") { g = Math.round(g * 0.8 * 100) / 100; }
+    const r4 = document.querySelector('input[name=gpaScale][value="4"]');
+    const r100 = document.querySelector('input[name=gpaScale][value="100"]');
+    if (r4 && r100) { r4.checked = p.gpaScale !== "100"; r100.checked = p.gpaScale === "100"; }
+    document.getElementById("gpa").value = g;
+  }
+  if (Array.isArray(p.countries) && p.countries.length) {
+    document.querySelectorAll("input[name=country]").forEach(cb => {
+      if (!cb.checked && p.countries.includes(cb.value)) cb.checked = true;
+    });
+  }
+  if (!document.querySelector("input[name=purpose]:checked") && p.purpose) {
+    const r = document.querySelector(`input[name=purpose][value="${p.purpose}"]`);
+    if (r) r.checked = true;
+  }
+  if (!document.getElementById("budget").value && p.budget) document.getElementById("budget").value = p.budget;
 }
 
 /** 收集并校验问卷输入，保存 quiz:last 后调用推荐引擎渲染结果 */
