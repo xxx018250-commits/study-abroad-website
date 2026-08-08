@@ -1,20 +1,49 @@
-:root { --primary:#1e3a8a; --bg:#ffffff; --text:#1f2937; --muted:#6b7280;
-        --border:#e5e7eb; --radius:8px; }
-* { margin:0; padding:0; box-sizing:border-box; }
-body { background:var(--bg); color:var(--text); font-family:"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.6; }
-.container { max-width:1100px; margin:0 auto; padding:0 16px; }
+/* =====================================================================
+   留学自测 · 全局样式
+   设计系统：Stitch「Academic Prestige Modern」（Deep Blue EdTech）
+   主色 #1E3A8A / 次色 #3B82F6 / 深色 #0F172A / 背景 #F7F9FB
+   ===================================================================== */
+:root {
+  --primary: #1e3a8a;
+  --primary-strong: #00236f;
+  --secondary: #3b82f6;
+  --tertiary: #0f172a;
+  --bg: #f7f9fb;
+  --surface: #ffffff;
+  --text: #191c1e;
+  --muted: #444651;
+  --border: #e2e8f0;
+  --input-bg: #f1f5f9;
+  --radius: 8px;
+  --radius-lg: 24px;
+  --shadow-card: 0 10px 30px rgba(30, 58, 138, 0.08);
+  --shadow-card-hover: 0 14px 34px rgba(30, 58, 138, 0.14);
+  --font-display: "Sora", "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-body: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 { font-family: var(--font-display); color: var(--text); }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+main { min-height: 60vh; }
 
-/* ===== PillNav 灵动岛导航 ===== */
-.pill-nav-container { display:flex; justify-content:center; padding:14px 0 10px; }
+/* ===== PillNav 灵动岛导航（深色毛玻璃胶囊）===== */
+.pill-nav-container { display: flex; justify-content: center; padding: 16px 0 12px; }
 .pill-nav {
-  --nav-h: 42px;
+  --nav-h: 44px;
   --pill-pad-x: 18px;
   --pill-gap: 3px;
-  --base: #000000;        /* 胶囊条底色（iPhone 灵动岛黑） */
-  --pill-bg: #ffffff;     /* 白色 pills */
-  --pill-text: #000000;   /* pill 文字 */
-  --hover-text: #ffffff;  /* hover 后文字 */
-  --ease: cubic-bezier(0.33, 1, 0.68, 1); /* power3.easeOut 近似 */
+  --base: #0f172a;        /* 胶囊条底色（深色玻璃） */
+  --pill-bg: #ffffff;
+  --pill-text: #000000;
+  --hover-text: #ffffff;
+  --ease: cubic-bezier(0.33, 1, 0.68, 1);
   width: max-content;
   max-width: 100%;
   display: flex;
@@ -28,7 +57,9 @@ body { background:var(--bg); color:var(--text); font-family:"PingFang SC","Micro
   height: var(--nav-h);
   background: var(--base);
   border-radius: 9999px;
-  box-shadow: 0 4px 18px rgba(0,0,0,.25);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
 }
 .pill-logo {
   width: var(--nav-h);
@@ -41,7 +72,7 @@ body { background:var(--bg); color:var(--text); font-family:"PingFang SC","Micro
   justify-content: center;
   overflow: hidden;
   margin-right: 8px;
-  box-shadow: 0 4px 18px rgba(0,0,0,.25);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
   text-decoration: none;
 }
 .pill-logo-icon {
@@ -167,7 +198,7 @@ body { background:var(--bg); color:var(--text); font-family:"PingFang SC","Micro
     right: 0;
     background: var(--base);
     border-radius: 20px;
-    box-shadow: 0 8px 32px rgba(0,0,0,.18);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
     z-index: 998;
     opacity: 0;
     transform: translateY(-8px);
@@ -197,81 +228,183 @@ body { background:var(--bg); color:var(--text); font-family:"PingFang SC","Micro
   .mobile-menu-popover .mobile-menu-link:hover { background-color: var(--pill-text); color: var(--hover-text); }
   .mobile-menu-popover .mobile-menu-link.is-active { background-color: var(--pill-text); color: var(--hover-text); }
 }
-.card { background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding:20px; margin-bottom:16px; }
-.btn { display:inline-block; background:var(--primary); color:#fff; border:none; border-radius:var(--radius);
-       padding:10px 18px; font-size:15px; cursor:pointer; text-decoration:none; }
-.btn.secondary { background:#fff; color:var(--primary); border:1px solid var(--primary); }
-input,select,textarea { width:100%; padding:9px 12px; border:1px solid var(--border); border-radius:var(--radius); font-size:15px; }
-label { display:block; font-size:14px; color:var(--muted); margin:12px 0 4px; }
-footer { border-top:1px solid var(--border); padding:20px 0; margin-top:40px; color:var(--muted); font-size:13px; text-align:center; }
 
-/* 学校库：国家筛选 + 卡片列表 */
-#filters { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0 14px; }
-.chip { padding:8px 18px; border:1px solid var(--border); border-radius:999px; background:#fff;
-        color:var(--text); font-size:14px; cursor:pointer; transition:all .2s; }
-.chip:hover { border-color:var(--primary); color:var(--primary); }
-.chip.on { background:var(--primary); border-color:var(--primary); color:#fff; }
-.schools-mail { margin:24px 0 8px; padding:16px 18px; background:#f5f7ff; border:1px solid #dbe3ff;
-  border-radius:var(--radius); color:var(--text); font-size:15px; text-align:center; }
-.schools-mail a { color:var(--primary); font-weight:600; text-decoration:none; }
+/* ===== 卡片（大圆角 + 柔和阴影）===== */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+.card:hover { box-shadow: var(--shadow-card-hover); border-color: rgba(59, 130, 246, 0.5); }
+.card h2 { font-size: 19px; color: var(--primary); margin-bottom: 10px; }
+.card p { font-size: 15px; margin: 6px 0; color: var(--text); }
+.card ul, .card ol { margin: 6px 0 8px 22px; }
+.card li { font-size: 15px; margin: 4px 0; }
+
+/* ===== 按钮（Pill 形状）===== */
+.btn {
+  display: inline-block;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 9999px;
+  padding: 10px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  box-shadow: 0 6px 16px rgba(30, 58, 138, 0.22);
+}
+.btn:hover { background: var(--primary-strong); transform: translateY(-1px); box-shadow: 0 8px 20px rgba(30, 58, 138, 0.3); }
+.btn.secondary {
+  background: #fff;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+  box-shadow: none;
+}
+.btn.secondary:hover { background: #f0f4ff; }
+.btn.add-btn, .btn.del { box-shadow: none; }
+
+/* ===== 表单 ===== */
+input, select, textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid transparent;
+  background: var(--input-bg);
+  border-radius: 16px;
+  font-size: 15px;
+  font-family: var(--font-body);
+  color: var(--text);
+  transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  background: #fff;
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.18);
+}
+label { display: block; font-size: 13px; font-weight: 600; color: var(--muted); margin: 14px 0 6px; }
+footer {
+  border-top: 1px solid var(--border);
+  padding: 24px 0;
+  margin-top: 48px;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+/* ===== 学校库：国家筛选 + 卡片列表 ===== */
+#filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 16px; }
+.chip {
+  padding: 8px 18px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--text);
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 2px 6px rgba(30, 58, 138, 0.05);
+}
+.chip:hover { border-color: var(--primary); color: var(--primary); }
+.chip.on { background: var(--primary); border-color: var(--primary); color: #fff; box-shadow: 0 6px 14px rgba(30, 58, 138, 0.25); }
+.schools-mail {
+  margin: 24px 0 8px;
+  padding: 16px 18px;
+  background: #f5f7ff;
+  border: 1px solid #dbe3ff;
+  border-radius: var(--radius-lg);
+  color: var(--text);
+  font-size: 15px;
+  text-align: center;
+}
+.schools-mail a { color: var(--primary); font-weight: 600; text-decoration: none; }
 /* 收藏星标 */
-.school-card-wrap { position:relative; }
-.fav-star { position:absolute; top:8px; right:8px; width:34px; height:34px; border-radius:50%;
-  background:rgba(255,255,255,.92); border:1px solid var(--border); color:#9ca3af; font-size:19px;
-  cursor:pointer; line-height:1; display:flex; align-items:center; justify-content:center;
-  transition:all .2s; box-shadow:0 2px 8px rgba(0,0,0,.12); }
-.fav-star:hover { transform:scale(1.12); color:#f59e0b; }
-.fav-star.on { color:#f59e0b; background:#fff8e6; border-color:#fde68a; }
-.fav-bar { display:flex; align-items:center; gap:10px; margin:14px 0; padding:10px 14px;
-  background:#fafbff; border:1px solid var(--border); border-radius:var(--radius); font-size:14px; color:var(--muted); }
-.fav-bar b { color:var(--primary); font-size:16px; }
-#search { margin-bottom:20px; }
-#list { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; margin-bottom:40px; }
-.school-card { display:block; text-decoration:none; color:inherit; padding:0; margin:0; overflow:hidden;
-               transition:box-shadow .2s, transform .2s; }
-.school-card:hover { box-shadow:0 4px 14px rgba(30,58,138,.15); transform:translateY(-2px); }
-.school-card img { width:100%; height:160px; object-fit:cover; display:block; background:var(--border); }
-.school-card h3 { margin:12px 14px 4px; font-size:18px; }
-.school-card p { margin:2px 14px; font-size:14px; color:var(--text); }
-.school-card p.muted { color:var(--muted); font-size:13px; }
-.school-card p:last-child { margin-bottom:14px; }
-@media (max-width:768px){ #list { grid-template-columns:1fr; } }
+.school-card-wrap { position: relative; }
+.fav-star {
+  position: absolute; top: 10px; right: 10px;
+  width: 34px; height: 34px; border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--border);
+  color: #9ca3af; font-size: 19px;
+  cursor: pointer; line-height: 1;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+.fav-star:hover { transform: scale(1.12); color: #f59e0b; }
+.fav-star.on { color: #f59e0b; background: #fff8e6; border-color: #fde68a; }
+.fav-bar {
+  display: flex; align-items: center; gap: 10px; margin: 14px 0; padding: 10px 14px;
+  background: #fafbff; border: 1px solid var(--border);
+  border-radius: var(--radius-lg); font-size: 14px; color: var(--muted);
+}
+.fav-bar b { color: var(--primary); font-size: 16px; }
+#search { margin-bottom: 20px; }
+#list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; margin-bottom: 40px; }
+.school-card {
+  display: block; text-decoration: none; color: inherit;
+  padding: 0; margin: 0; overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+}
+.school-card:hover { box-shadow: var(--shadow-card-hover); transform: translateY(-3px); border-color: rgba(59, 130, 246, 0.5); }
+.school-card img { width: 100%; height: 160px; object-fit: cover; display: block; background: var(--border); }
+.school-card h3 { margin: 14px 16px 4px; font-size: 18px; font-weight: 700; }
+.school-card p { margin: 2px 16px; font-size: 14px; color: var(--text); }
+.school-card p.muted { color: var(--muted); font-size: 13px; }
+.school-card p:last-child { margin-bottom: 16px; }
+@media (max-width: 768px) { #list { grid-template-columns: 1fr; } }
 
-/* 学校详情：kv 信息表 + 占位文字 */
-.muted { color:var(--muted); }
-.kv { width:100%; border-collapse:collapse; margin-bottom:14px; }
-.kv td { padding:9px 4px; font-size:15px; border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
-.kv td:first-child { color:var(--muted); width:110px; white-space:nowrap; }
-h1 small { font-size:16px; font-weight:400; color:var(--muted); }
-#detail img { width:100%; max-height:300px; object-fit:cover; border-radius:var(--radius); margin-bottom:16px; background:var(--border); }
+/* ===== 学校详情：kv 信息表 ===== */
+.muted { color: var(--muted); }
+.kv { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+.kv td { padding: 9px 4px; font-size: 15px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.kv td:first-child { color: var(--muted); width: 110px; white-space: nowrap; }
+h1 small { font-size: 16px; font-weight: 400; color: var(--muted); }
+#detail img { width: 100%; max-height: 300px; object-fit: cover; border-radius: var(--radius-lg); margin-bottom: 16px; background: var(--border); }
 
-/* 通用流程页：卡片内排版 */
-.card h2 { font-size:18px; color:var(--primary); margin-bottom:10px; }
-.card p { font-size:15px; margin:6px 0; }
-.card ul, .card ol { margin:6px 0 8px 22px; }
-.card li { font-size:15px; margin:4px 0; }
+/* ===== 通用流程页 ===== */
+main h1 { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin: 8px 0 4px; }
+main > p { color: var(--muted); margin-bottom: 16px; }
 
-/* 响应式网格（通用） */
-.grid-2, .grid-3 { display:grid; gap:16px; }
-.grid-2 { grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); }
-.grid-3 { grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); }
-@media (max-width:768px){ .grid-2, .grid-3 { grid-template-columns:1fr; } }
+/* ===== 响应式网格 ===== */
+.grid-2, .grid-3 { display: grid; gap: 20px; }
+.grid-2 { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+@media (max-width: 768px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
 
-/* 首页：hero + banner + 入口卡片 */
-.hero { text-align:center; padding:38px 0 6px; }
-.hero h1 { font-size:34px; color:var(--primary); }
-.tagline { color:var(--muted); font-size:16px; margin-top:8px; }
-.banner { width:100%; height:auto; display:block; border-radius:var(--radius);
-          border:1px solid var(--border); margin:20px 0 4px; background:var(--border); }
-.entries { margin:26px 0 8px; }
-.entry-card { display:flex; flex-direction:column; margin-bottom:0; }
-.entry-icon { font-size:30px; line-height:1; margin-bottom:10px; }
-.entry-card h3 { font-size:18px; color:var(--primary); margin-bottom:6px; }
-.entry-card p { font-size:14px; color:var(--text); margin-bottom:14px; flex:1; }
-.entry-links { display:flex; gap:10px; flex-wrap:wrap; }
-.count { text-align:center; font-size:14px; margin:20px 0 6px; }
-@media (max-width:768px){
-  .hero { padding-top:24px; }
-  .hero h1 { font-size:28px; }
-  .tagline { font-size:15px; }
+/* ===== 首页：hero + banner + 入口卡片 ===== */
+.hero { text-align: center; padding: 44px 0 8px; }
+.hero h1 { font-size: 40px; font-weight: 800; letter-spacing: -0.02em; color: var(--primary); }
+.tagline { color: var(--muted); font-size: 17px; margin-top: 10px; }
+.banner {
+  width: 100%; height: auto; display: block;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  margin: 24px 0 4px;
+  background: var(--border);
+  box-shadow: var(--shadow-card);
+}
+.entries { margin: 32px 0 8px; }
+.entry-card { display: flex; flex-direction: column; margin-bottom: 0; }
+.entry-icon { font-size: 32px; line-height: 1; margin-bottom: 12px; }
+.entry-card h3 { font-size: 18px; color: var(--primary); margin-bottom: 6px; }
+.entry-card p { font-size: 14px; color: var(--text); margin-bottom: 14px; flex: 1; }
+.entry-links { display: flex; gap: 10px; flex-wrap: wrap; }
+.count { text-align: center; font-size: 14px; margin: 20px 0 6px; color: var(--muted); }
+@media (max-width: 768px) {
+  .hero { padding-top: 26px; }
+  .hero h1 { font-size: 30px; }
+  .tagline { font-size: 15px; }
+  .container { padding: 0 16px; }
 }
