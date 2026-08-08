@@ -15,9 +15,19 @@ async function init() {
   } catch (e) {
     console.error("专业列表加载失败", e);
   }
-  document.getElementById("major").innerHTML = renderMajorOptions(m, "请选择本科专业");
-  restoreLastQuiz();
-  prefillFromProfile();
+  const majorEl = document.getElementById("major");
+  if (!majorEl) return;
+  try {
+    // 优先分组渲染；若 renderMajorOptions 不可用（缓存旧版 common.js）则回退平铺
+    majorEl.innerHTML = typeof renderMajorOptions === "function"
+      ? renderMajorOptions(m, "请选择本科专业")
+      : `<option value="">请选择本科专业</option>` + Object.keys(m).map(k => `<option value="${k}">${k}</option>`).join("");
+  } catch (e) {
+    console.error("专业下拉渲染失败，回退平铺", e);
+    majorEl.innerHTML = `<option value="">请选择本科专业</option>` + Object.keys(m).map(k => `<option value="${k}">${k}</option>`).join("");
+  }
+  try { restoreLastQuiz(); } catch (e) { console.error("回填上次问卷失败", e); }
+  try { prefillFromProfile(); } catch (e) { console.error("档案预填失败", e); }
 }
 
 /* 从个人档案预填（仅填充空字段，不覆盖用户已填内容） */
