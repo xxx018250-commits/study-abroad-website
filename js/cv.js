@@ -154,22 +154,17 @@ function loadExample() {
   document.getElementById("cvArea").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
-/* 翻译成英文：调用 Google 翻译免费接口翻译预览文本；失败提示需要梯子 */
+/* 翻译成英文（中英对照）：逐段翻译，上中文下英文 */
 async function translateToEn() {
   const el = document.getElementById("cvArea");
   const text = (el.innerText || "").trim();
   if (!text) { alert("请先生成 CV 内容，再点击「翻译成英文」"); return; }
+  const paras = text.split(/\n+/).map(s => s.trim()).filter(Boolean);
   try {
-    const res = await fetch(
-      "https://translate.googleapis.com/translate_a/single?client=gtx&sl=zh-CN&tl=en&dt=t&q=" + encodeURIComponent(text),
-      { method: "GET" }
-    );
-    if (!res.ok) throw new Error("HTTP " + res.status);
-    const data = await res.json();
-    const en = data[0].map(x => x[0] || "").join("");
-    el.innerHTML = `<p style="white-space:pre-wrap;line-height:1.6">${esc(en)}</p>`;
+    const pairs = await Promise.all(paras.map(async zh => ({ zh, en: await translateZhToEn(zh) })));
+    el.innerHTML = renderBilingualHtml(pairs);
     store.set("cv:draft", { html: el.innerHTML });
-    alert("已翻译为英文（可继续手动编辑后导出 PDF）。");
+    alert("已生成中英对照（上：中文，下：英文），可继续手动编辑后导出 PDF。");
   } catch (e) {
     alert("翻译失败：请确认网络可访问 Google 翻译（需要梯子），或手动用英文重写内容。");
   }

@@ -97,6 +97,28 @@ function renderMajorOptions(majorsMap, placeholderText) {
   return `<option value="">${placeholderText || "请选择"}</option>` + groupsHtml +
     (extra.length ? `<optgroup label="其他">${extra.map(k => `<option value="${k}">${k}</option>`).join("")}</optgroup>` : "");
 }
+/* 调用 Google 翻译免费接口：中文 → 英文 */
+async function translateZhToEn(text) {
+  const res = await fetch(
+    "https://translate.googleapis.com/translate_a/single?client=gtx&sl=zh-CN&tl=en&dt=t&q=" + encodeURIComponent(text),
+    { method: "GET" }
+  );
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  const data = await res.json();
+  return data[0].map(x => x[0] || "").join("");
+}
+
+/* 把中英对照段落渲染为预览区 HTML（上：中文，下：英文） */
+function renderBilingualHtml(pairs) {
+  const e = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  return pairs.map(p =>
+    `<div style="margin:10px 0;padding:10px 12px;border-left:3px solid #1e3a8a;background:#f6f8ff">` +
+    `<p style="margin:0 0 6px;line-height:1.6">${e(p.zh)}</p>` +
+    `<p style="margin:0;line-height:1.6;color:#1e3a8a">${e(p.en)}</p>` +
+    `</div>`
+  ).join("");
+}
+
 const store = {
   get(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch { return d; } },
   set(k, v) { localStorage.setItem(k, JSON.stringify(v)); },
