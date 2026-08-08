@@ -45,9 +45,10 @@ body { background:var(--bg); color:var(--text); font-family:"PingFang SC","Micro
   text-decoration: none;
 }
 .pill-logo-icon {
-  font-size: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   line-height: 1;
-  display: inline-block;
   transition: transform 0.6s var(--ease);
 }
 .pill-logo:hover .pill-logo-icon { transform: rotate(360deg); }

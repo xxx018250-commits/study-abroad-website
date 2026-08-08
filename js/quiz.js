@@ -30,16 +30,16 @@ function startQuiz() {
   const purposeEl = document.querySelector("input[name=purpose]:checked");
   const budget = parseFloat(document.getElementById("budget").value);
 
-  if (!major) { alert("请选择本科专业"); return; }
-  if (rawGpa === "" || !isFinite(parseFloat(rawGpa))) { alert("请填写 GPA 成绩"); return; }
+  if (!major) { alert("请选择本科专业"); return false; }
+  if (rawGpa === "" || !isFinite(parseFloat(rawGpa))) { alert("请填写 GPA 成绩"); return false; }
   const gpaNum = parseFloat(rawGpa);
   const maxGpa = scale === "100" ? 100 : 4;
   if (gpaNum < 0 || gpaNum > maxGpa) {
     alert(scale === "100" ? "百分制 GPA 需在 0–100 之间" : "4.0 制 GPA 需在 0–4 之间");
-    return;
+    return false;
   }
-  if (!purposeEl) { alert("请选择留学目的"); return; }
-  if (!isFinite(budget) || budget <= 0) { alert("请填写年度预算（万元/年）"); return; }
+  if (!purposeEl) { alert("请选择留学目的"); return false; }
+  if (!isFinite(budget) || budget <= 0) { alert("请填写年度预算（万元/年）"); return false; }
 
   const input = {
     major,
@@ -52,8 +52,9 @@ function startQuiz() {
   };
 
   store.set("quiz:last", input);
-  // 提交后跳转到独立推荐结果页
+  // 提交后跳转到独立推荐结果页（return false 阻止表单默认提交，否则刷新覆盖跳转）
   location.href = "quiz-result.html";
+  return false;
 }
 
 /** 渲染冲刺 / 匹配 / 保底三档院校卡片 */

@@ -29,7 +29,9 @@ const Nav = {
       <div class="pill-nav-container">
         <nav class="pill-nav" aria-label="主导航">
           <a class="pill-logo" href="index.html" aria-label="返回首页" title="留学自测">
-            <span class="pill-logo-icon">✈</span>
+            <span class="pill-logo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="#ffffff"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+            </span>
           </a>
           <div class="pill-nav-items desktop-only">
             <ul class="pill-list" role="menubar">${items}</ul>
