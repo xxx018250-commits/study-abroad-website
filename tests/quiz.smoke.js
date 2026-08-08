@@ -68,6 +68,8 @@ const sandbox = {
     loadJSON: async url => JSON.parse(read(url)),
     allSchools: async () => JSON.parse(read("data/schools.json")),
   },
+  // 适配：quiz.js 的 init() 调用 common.js 的 renderMajorOptions（此处用平铺渲染 stub）
+  renderMajorOptions: (m, ph) => `<option value="">${ph || "请选择"}</option>` + Object.keys(m).map(k => `<option value="${k}">${k}</option>`).join(""),
 };
 sandbox.window = sandbox; // 模拟浏览器 window===全局，令 recommend.js 的 window.Recommend 成为全局 Recommend
 
