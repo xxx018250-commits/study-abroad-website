@@ -5,13 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>留学自测 · 学校库</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
   <header id="nav"></header>
   <main class="container">
     <h1>学校库</h1>
     <div id="filters"></div>
-    <input id="search" placeholder="搜索学校名/专业">
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px">
+      <input id="search" placeholder="搜索学校名/专业" style="flex:1;min-width:220px;margin-bottom:0">
+      <select id="sort" onchange="apply()" style="width:auto;padding:9px 12px">
+        <option value="">默认排序</option>
+        <option value="cost-asc">年均花费 低→高</option>
+        <option value="cost-desc">年均花费 高→低</option>
+        <option value="rank">QS 排名 ↑</option>
+        <option value="gate">GPA 门槛 高→低</option>
+        <option value="name">按名称</option>
+      </select>
+    </div>
     <div class="fav-bar">我的收藏 <b id="favCount">0</b> 所 <a class="btn secondary" href="compare.html" style="padding:6px 16px;font-size:14px">去对比</a></div>
     <div id="list"></div>
     <div class="schools-mail">没有心仪的学校？欢迎把你的情况发邮件到 <a href="mailto:juice99949@qq.com">juice99949@qq.com</a>，我们为你进一步推荐匹配的院校。</div>
@@ -38,6 +49,7 @@
       const kw = document.getElementById("search").value.trim().toLowerCase();
       let list = all.filter(s => curCountry === "all" || s.country === curCountry);
       if (kw) list = list.filter(s => s.name.toLowerCase().includes(kw) || s.nameZh.includes(kw) || s.hotMajors.some(m => m.includes(kw)));
+      list = sortList(list);
       document.getElementById("list").innerHTML = list.map(s => `
         <div class="school-card-wrap">
           <a class="card school-card" href="school.html?id=${s.id}">
@@ -51,6 +63,19 @@
                   onclick="toggleFav('${s.id}', this)">${store.favs.has(s.id)?"★":"☆"}</button>
         </div>`).join("") || `<p>没有匹配的学校</p>`;
       updateFavCount();
+    }
+    function sortList(list) {
+      const v = document.getElementById("sort").value;
+      if (!v) return list;
+      const l = [...list];
+      switch (v) {
+        case "cost-asc": l.sort((a, b) => a.totalCostAnnual - b.totalCostAnnual); break;
+        case "cost-desc": l.sort((a, b) => b.totalCostAnnual - a.totalCostAnnual); break;
+        case "rank": l.sort((a, b) => a.worldRank - b.worldRank); break;
+        case "gate": l.sort((a, b) => b.gpaGate - a.gpaGate); break;
+        case "name": l.sort((a, b) => a.nameZh.localeCompare(b.nameZh, "zh")); break;
+      }
+      return l;
     }
     function toggleFav(id, btn) {
       const added = store.favs.toggle(id);

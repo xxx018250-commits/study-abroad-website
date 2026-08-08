@@ -76,6 +76,8 @@ function startQuiz() {
     gpa: Recommend.normalizeGpa(gpaNum, scale),
     purpose: purposeEl.value,
     budget,
+    langType: document.getElementById("langType").value || "",
+    langScore: document.getElementById("langScore").value || "",
   };
 
   store.set("quiz:last", input);

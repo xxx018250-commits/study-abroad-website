@@ -28,6 +28,8 @@ const els = {
   major: { value: "", innerHTML: "", querySelector: () => ({ value: st.major }) },
   gpa: gpaEl,
   budget: budgetEl,
+  langType: { value: "" },
+  langScore: { value: "" },
   result: { innerHTML: "" },
 };
 const document = {

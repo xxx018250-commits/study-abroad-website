@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>推荐结果 · 留学自测</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <style>
     .qr-tip { color:var(--muted); font-size:14px; margin:6px 0 18px; }
     .qr-actions { display:flex; gap:12px; flex-wrap:wrap; margin:8px 0 24px; }
@@ -25,6 +26,13 @@
     .qr-score { text-align:right; flex-shrink:0; }
     .qr-score b { display:block; font-size:20px; color:var(--primary); }
     .qr-score span { font-size:12px; color:var(--muted); }
+    .qr-badge { display:inline-block; font-size:12px; padding:2px 9px; border-radius:99px;
+      background:#f1f3f5; color:var(--muted); vertical-align:middle; margin-left:6px; font-weight:500; }
+    .qr-badge.ok { background:#e7f6ec; color:#15803d; }
+    .qr-badge.warn { background:#fef3e2; color:#b45309; }
+    .qr-reasons { list-style:none; margin:6px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:5px 12px; }
+    .qr-reasons li { font-size:12px; color:var(--muted); }
+    .qr-reasons li::before { content:"✓ "; color:var(--primary); }
     .qr-mail { margin-top:30px; padding:18px 20px; background:#f5f7ff; border:1px solid #dbe3ff;
       border-radius:var(--radius); color:var(--text); font-size:15px; text-align:center; }
     .qr-mail a { color:var(--primary); font-weight:600; text-decoration:none; }
@@ -81,17 +89,27 @@
         <section class="qr-tier">
           <h2>${labels[k]} <small class="muted">(${buckets[k].length})</small></h2>
           <p class="sub">${subs[k]}</p>
-          ${buckets[k].length ? buckets[k].map(({ school, score }, i) => `
+          ${buckets[k].length ? buckets[k].map((item, i) => {
+            const school = item.school;
+            const langBadge = item.langOk === true
+              ? '<span class="qr-badge ok">✅ 语言达标</span>'
+              : item.langOk === false
+                ? `<span class="qr-badge warn">⚠️ 语言未达标</span>`
+                : '<span class="qr-badge">语言未填</span>';
+            const reasons = (item.reasons || []).map(r => `<li>${r}</li>`).join("");
+            return `
             <a class="qr-item" href="school.html?id=${school.id}">
               <span class="qr-num">${i + 1}</span>
               <div class="qr-main">
-                <h3>${school.nameZh} <small>${school.name}</small></h3>
+                <h3>${school.nameZh} <small>${school.name}</small> ${langBadge}</h3>
                 <div class="qr-meta">${COUNTRY_LABELS[school.country] || school.country} · QS ${school.worldRank} ·
                   年均 ${school.totalCostAnnual} 万元 · 雅思 ${school.ieltsRequirement} ·
                   推荐方向：${school.hotMajors.slice(0, 2).join("、")}</div>
+                ${reasons ? `<ul class="qr-reasons">${reasons}</ul>` : ""}
               </div>
-              <div class="qr-score"><b>${Math.round(score)}</b><span>匹配度</span></div>
-            </a>`).join("") : empty}
+              <div class="qr-score"><b>${Math.round(item.score)}</b><span>匹配度</span></div>
+            </a>`;
+          }).join("") : empty}
         </section>`).join("");
       document.getElementById("qr-result").innerHTML = html;
     }
